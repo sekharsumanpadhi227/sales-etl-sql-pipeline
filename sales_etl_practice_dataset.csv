@@ -1,0 +1,1251 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Quantity,Unit_Price,City,Payment_Mode,Order_Status
+ORD-10681,2025-09-16,Siddharth Gupta,Bluetooth Speaker,Audio,1,2827.22,Bengaluru,COD,Delivered
+ORD-11103,2026-08-28,Karan Sen,Laptop,Computers,2,56248.07,Kolkata,UPI,Delivered
+ORD-10395,2025-02-15,Sneha Iyer,Android Tablet,Mobile Devices,5,19480.58,Bengaluru,Debit Card,Delivered
+ORD-10931,2025-04-28,Anika Bhat,All-in-One Printer,Peripherals,1,11556.4,Mumbai,Debit Card,Delivered
+ORD-10498,2026-10-01,Reyansh Mishra,Laptop,Computers,10,57276.89,Mumbai,UPI,Delivered
+ORD-10463,2026-06-06,Siddharth Padhi,All-in-One Printer,Peripherals,5,12352.03,Hyderabad,Cash,Delivered
+ORD-10951,2026-05-28,Kabir Gupta,Wireless Headphones,Audio,5,3520.74,Pune,UPI,Cancelled
+ORD-10082,2026-07-01,Diya Choudhury,Laptop,Computers,10,55259.05,Hyderabad,Credit Card,Pending
+ORD-10044,2026-09-11,Krishna Verma,Laptop,Computers,1,54358.54,Chennai,Net Banking,Delivered
+ORD-10129,2025-06-13,Nikhil Mishra,Ergonomic Mouse,Accessories,3,1859.23,Delhi,Credit Card,cancelled
+ORD-11171,2026-10-16,Kavita Padhi,27-inch Monitor,Peripherals,1,16832.19,Mumbai,UPI,Delivered
+ORD-10744,2025-04-19,Swati Bhat,Wireless Headphones,Audio,1,3552.04,MUMBAI,UPI,Delivered
+ORD-10514,2026-01-24,Karan Gupta,Wireless Headphones,Audio,1,3468.44,Kolkata,COD,Cancelled
+ORD-10462,2026-10-19,Ananya Mohanty,Mini Projector,Peripherals,1,13853.69,Pune,UPI,Delivered
+ORD-11168,2025-05-27,Sai Kumar,Smartphone,Mobile Devices,1,25311.82,Kolkata,Cash,Pending
+ORD-10653,2025-06-19,Krishna Agarwal,Wi-Fi 6 Router,Accessories,2,3891.79,Delhi,UPI,Delivered
+ORD-11051,2026-04-29,Deepak Kulkarni,Mechanical Keyboard,Accessories,4,4274.01,Delhi,UPI,Returned
+ORD-10946,08/05/2025,Ayaan Choudhury,Ergonomic Mouse,Accessories,1,1965.35,Bhubaneswar,Debit Card,Shipped
+ORD-11044,2025-06-07,Atharv Mishra,Mechanical Keyboard,Accessories,2,4326.51,Hyderabad,UPI,Delivered
+ORD-11140,2026-10-11,Siddharth Kapoor,External SSD 1TB,Accessories,1,7155.69,Pune,UPI,Pending
+ORD-10210,2025-01-22,Anika Iyer,Wireless Headphones,Audio,4,3406.28,Hyderabad,Debit Card,Delivered
+ORD-10943,2026-08-06,Diya Mishra,Mini Projector,Peripherals,3,14031.08,Chennai,UPI,Delivered
+ORD-11119,2026-10-01,Vihaan Verma,Mechanical Keyboard,Accessories,2,4286.17,Chennai,UPI,Pending
+ORD-10779,2025-12-30,Vikram Singh,Wi-Fi 6 Router,Accessories,1,4065.04,Bengaluru,UPI,Delivered
+ORD-10271,2026-10-30,Nikhil Joshi,Smartphone,Mobile Devices,4,24085.63,Delhi,Credit Card,Delivered
+ORD-10619,2025-03-07,Nikhil Iyer,Ergonomic Mouse,Accessories,5,1865.59,Bhubaneswar,Debit Card,Delivered
+ORD-10244,2026-03-10,Kavita Agarwal,Wi-Fi 6 Router,Accessories,1,4027.62,Bengaluru,UPI,Delivered
+ORD-10629,2026-02-03,Aditya Joshi,All-in-One Printer,Peripherals,2,12182.99,Delhi,UPI,Delivered
+ORD-10821,2025-08-25,,27-inch Monitor,Peripherals,1,17264.42,Hyderabad,Debit Card,Delivered
+ORD-11067,2025-01-03,Rahul Menon,Bluetooth Speaker,Audio,1,2723.77,Delhi,UPI,Cancelled
+ORD-10709,2026-09-13,Kiara Kulkarni,Wireless Headphones,Audio,1,3613.6,Kolkata,Credit Card,Delivered
+ORD-10877,2025-11-08,Ananya Patel,All-in-One Printer,Peripherals,2,11642.35,pune,UPI,Delivered
+ORD-10651,2025-12-11,Sai Joshi,Smartphone,Mobile Devices,4,25776.9,Bengaluru,Credit Card,Cancelled
+ORD-10171,2026-05-16,,Android Tablet,Mobile Devices,2,20318.73,Pune,UPI,Delivered
+ORD-10895,2026-08-06,Priya Mishra,External SSD 1TB,Accessories,1,7492.1,Hyderabad,UPI,Delivered
+ORD-11148,2025-02-27,Reyansh Reddy,HD Webcam,Peripherals,1,2428.48,Bengaluru,UPI,Returned
+ORD-10425,2025-04-16,Shruti Padhi,Ergonomic Mouse,Accessories,1,1865,Chennai,Net Banking,Delivered
+ORD-10763,2025-09-09,Ishaan Gupta,USB-C Fast Charger,Accessories,1,1319.69,Delhi,UPI,Delivered
+ORD-10175,2025-11-11,Meera Agarwal,USB-C Fast Charger,Accessories,2,1268.03,BENGALURU,CREDIT CARD,Delivered
+ORD-10814,2026-07-18,Krishna Sen,27-inch Monitor,Peripherals,3,16890.93,Hyderabad,Cash,Pending
+ORD-10410,2026-07-13,Aditya Bhat,Fitness Smartwatch,Mobile Devices,1,4929.41,Chennai,Credit Card,Delivered
+ORD-10965,2026-08-13,Manish Bhat,27-inch Monitor,Peripherals,3,15707.73,Kolkata,Cash,Shipped
+ORD-11157,2026-08-03,Kabir Malhotra,Mechanical Keyboard,Accessories,5,4102.1,Hyderabad,UPI,Delivered
+ORD-10523,2025-10-21,Krishna Das,Bluetooth Speaker,Audio,2,2897.6,Kolkata,Cash,Delivered
+ORD-10428,2026-02-21,Arjun Gupta,Wireless Headphones,Audio,3,3459.07,Delhi,UPI,Delivered
+ORD-10436,2025-07-03,Atharv Mohanty,Mini Projector,Peripherals,1,13838.58,Bhubaneswar,UPI,Pending
+ORD-10623,10-Jul-2026,Pari Padhi,USB-C Fast Charger,Accessories,1,1342.5,Bengaluru,Net Banking,Cancelled
+ORD-10810,2026-07-21,Deepak Sen,Wireless Headphones,Audio,1,3447.61,Chennai,UPI,Pending
+ORD-10045,2025-09-28,,Wireless Headphones,Audio,2,3530.03,Delhi,cod,Delivered
+ORD-11179,2025-06-11,,Ergonomic Mouse,Accessories,1,1887.36,bengaluru,Debit Card,DELIVERED
+ORD-10761,2025-10-02,Diya Kumar,Wireless Headphones,Audio,4,3581.5,Chennai,Cash,Cancelled
+ORD-10746,2026-01-06,Myra Nair,External SSD 1TB,Accessories,2,7765.2,Chennai,CREDIT CARD,Delivered
+ORD-11150,2026-01-03,Myra Nair,Fitness Smartwatch,Mobile Devices,1,5065.44,Bengaluru,UPI,Pending
+ORD-10050,2026-01-23,,Mini Projector,Peripherals,4,14830.36,Bengaluru,Debit Card,DELIVERED
+ORD-10571,2025-08-13,Ayaan Singh,Wireless Headphones,Audio,2,3350.43,Kolkata,Credit Card,Shipped
+ORD-10297,2025-08-11,Rohan Mohanty,Smartphone,Mobile Devices,2,24780.87,Delhi,UPI,Delivered
+ORD-10576,2026-07-25,Karan Bhat,Bluetooth Speaker,Audio,1,2772.45,Delhi,Cash,Delivered
+ORD-10414,2026-07-20,Arjun Choudhury,Mini Projector,Peripherals,2,15220.12,Kolkata,Net Banking,Delivered
+ORD-10995,2026-02-15,Aditya Bose,Wireless Headphones,Audio,5,3549.61,Kolkata,Credit Card,Delivered
+ORD-10364,2025-11-06,Amit Bose,Bluetooth Speaker,Audio,2,,Mumbai,Cash,Delivered
+ORD-10968,2025-10-03,Navya Iyer,27-inch Monitor,Peripherals,1,17264.14,Hyderabad,Net Banking,Returned
+ORD-10079,2026-09-16,Ayaan Kapoor,Android Tablet,Mobile Devices,2,19868.99,Hyderabad,Debit Card,Delivered
+ORD-10064,2025-03-23,Rohan Reddy,Mini Projector,Peripherals,-2,13965.25,Delhi,Cash,Delivered
+ORD-10439,2025-09-12,Krishna Kumar,Mini Projector,Peripherals,2,14520.15,Kolkata,Cash,Delivered
+ORD-10561,2025-07-19,Vikram Das,27-inch Monitor,Peripherals,5,16585.26,Mumbai,UPI,Pending
+ORD-11178,2026-07-14,Deepak Joshi,Ergonomic Mouse,Accessories,5,1957.02,Bhubaneswar,Debit Card,Returned
+ORD-10936,2025-09-30,Myra Mishra,Android Tablet,Mobile Devices,1,18983.85,Kolkata,UPI,Delivered
+ORD-10295,14-Jul-2025,Manish Kumar,Ergonomic Mouse,Accessories,1,1890.05,Bhubaneswar,Net Banking,Delivered
+ORD-11159,2025-06-24,Shruti Kapoor,Mini Projector,Peripherals,3,14464.14,Delhi,Net Banking,Returned
+ORD-10077,2026-10-26,Krishna Menon,Smartphone,Mobile Devices,1,25382.9,bengaluru,UPI,Cancelled
+ORD-10544,2025-12-10,Anika Agarwal,Wireless Headphones,Audio,2,3528.45,Bengaluru,UPI,Shipped
+ORD-10520,2026-07-16,Vikram Padhi,Laptop,Computers,10,0,Bhubaneswar,Debit Card,Delivered
+ORD-10071,2026-01-09,Arjun Menon,Fitness Smartwatch,Mobile Devices,3,5187.23,Delhi,Debit Card,Delivered
+ORD-10866,2025-04-27,,Mini Projector,Peripherals,,14287.63,Bengaluru,UPI,Delivered
+ORD-10219,2025-03-02,Ishaan Malhotra,Fitness Smartwatch,Mobile Devices,2,4800.36,Delhi,UPI,Shipped
+ORD-11122,2025-03-24,Ayaan Iyer,All-in-One Printer,Peripherals,1,12379.67,pune,UPI,Returned
+ORD-10286,2026-02-04,Krishna Bhat,Mechanical Keyboard,Accessories,10,4463.52,Mumbai,COD,Shipped
+ORD-10953,2026-05-21,Arjun Kulkarni,Mechanical Keyboard,Accessories,1,4255.32,Hyderabad,UPI,Cancelled
+ORD-10718,2026-08-13,Neha Rao,HD Webcam,Peripherals,4,2574.54,Delhi,COD,Delivered
+ORD-10465,2026-07-04,Rohan Malhotra,External SSD 1TB,Accessories,2,7555.21,Mumbai,Credit Card,Delivered
+ORD-10788,2025-07-15,Pari Padhi,External SSD 1TB,Accessories,,7514.75,Kolkata,Cash,Cancelled
+ORD-10169,2026-09-06,Kavita Gupta,Ergonomic Mouse,Accessories,1,1988.91,Delhi,UPI,Delivered
+ORD-10045,2025-09-28,,Wireless Headphones,Audio,2,3530.03,Delhi,cod,Delivered
+ORD-10804,2025-09-07,Ishaan Singh,HD Webcam,Peripherals,2,2383.06,Pune,UPI,CANCELLED
+ORD-10310,2025-02-28,Rahul Rao,All-in-One Printer,Peripherals,3,12205.83,Bhubaneswar,Debit Card,delivered
+ORD-11198,2026-08-12,Shruti Nair,Smartphone,Mobile Devices,3,24136.6,Bengaluru,UPI,Delivered
+ORD-10032,2026-03-09,Riya Kapoor,Laptop,Computers,2,53345.81,Delhi,UPI,Returned
+ORD-10891,2025-11-01,Arjun Patel,USB-C Fast Charger,Accessories,1,1298.01,Chennai,UPI,Delivered
+ORD-11086,2025-09-02,Pari Bose,Mechanical Keyboard,Accessories,2,4431.76,Mumbai,UPI,delivered
+ORD-10555,2026-09-18,Swati Padhi,USB-C Fast Charger,Accessories,3,1251.5,Pune,UPI,Delivered
+ORD-10124,2025-04-04,Sai Kulkarni,Ergonomic Mouse,Accessories,3,1860.26,chennai,UPI,DELIVERED
+ORD-10087,2025-10-04,Ayaan Sen,Ergonomic Mouse,Accessories,3,1861.23,Kolkata,Credit Card,Delivered
+ORD-10391,2025-04-05,Reyansh Patel,Android Tablet,Mobile Devices,2,18623.21,Bengaluru,UPI,Delivered
+ORD-10579,2026-04-13,Krishna Rao,Mini Projector,Peripherals,1,14574.81,Kolkata,Debit Card,Shipped
+ORD-10562,2026-01-29,Meera Choudhury,HD Webcam,Peripherals,1,2417.97,Mumbai,UPI,Cancelled
+ORD-10102,2025-08-06,,Wi-Fi 6 Router,Accessories,1,3908.02,Chennai,DEBIT CARD,Delivered
+ORD-10424,2025-09-13,,Fitness Smartwatch,Mobile Devices,3,5090.26,Bengaluru,COD,Delivered
+ORD-10345,2025-01-10,Diya Choudhury,Smartphone,Mobile Devices,2,25597.71,Chennai,UPI,Delivered
+ORD-10452,08-17-2025,Amit Kapoor,Fitness Smartwatch,Mobile Devices,2,5100.35,Mumbai,Net Banking,pending
+ORD-10328,2026-11-05,Saanvi Singh,27-inch Monitor,Peripherals,1,16537.5,Pune,UPI,Delivered
+ORD-10733,2026-06-30,Reyansh Bhat,Mini Projector,Peripherals,1,14049.08,Bhubaneswar,UPI,Returned
+ORD-11186,2026-03-11,Riya Menon,Android Tablet,Mobile Devices,10,19377.13,Mumbai,net banking,Delivered
+ORD-10291,2026-07-24,Pooja Mohanty,Laptop,Computers,1,56442.03,CHENNAI,Debit Card,DELIVERED
+ORD-10630,2026-08-22,Deepak Iyer,Wireless Headphones,Audio,2,3616.38,Hyderabad,Cash,Delivered
+ORD-10938,2025-03-15,Rohan Agarwal,External SSD 1TB,Accessories,5,7409.67,mumbai,UPI,delivered
+ORD-10114,2025-09-27,Rahul Kumar,Wi-Fi 6 Router,Accessories,,4029.71,Chennai,UPI,Delivered
+ORD-10550,2025-05-31,Neha Bhat,HD Webcam,Peripherals,3,2435.57,Mumbai,Debit Card,Returned
+ORD-10559,2026-10-07,Meera Padhi,Mini Projector,Peripherals,3,14295.18,Hyderabad,Cash,Pending
+ORD-10631,2025-01-21,Kiara Verma,External SSD 1TB,Accessories,1,7511.5,Pune,UPI,Delivered
+ORD-11093,2026-04-30,Krishna Bose,USB-C Fast Charger,Accessories,1,1269.4,Chennai,Debit Card,Delivered
+ORD-11149,28-Oct-2025,Pari Mohanty,External SSD 1TB,Accessories,2,7208.74,Hyderabad,UPI,Delivered
+ORD-10917,2025-10-26,Krishna Das,USB-C Fast Charger,Accessories,1,1313.65,Pune,Cash,Delivered
+ORD-10156,2025-04-19,Siddharth Singh,Fitness Smartwatch,Mobile Devices,1,4778.37,Bengaluru,UPI,Delivered
+ORD-10983,2026-04-27,Navya Sharma,Fitness Smartwatch,Mobile Devices,1,4832.82,HYDERABAD,Credit Card,Delivered
+ORD-10232,2026-08-08,Arjun Padhi,Wi-Fi 6 Router,Accessories,2,3725.21,Chennai,UPI,Returned
+ORD-11066,2025-10-01,Aditya Sen,All-in-One Printer,,1,11750.53,Bengaluru,UPI,Delivered
+ORD-10882,2026-03-03,Aadhya Gupta,Android Tablet,Mobile Devices,2,20318.32,Pune,Credit Card,Delivered
+ORD-10052,2026-07-20,Meera Sen,USB-C Fast Charger,Accessories,1,1277.93,Chennai,UPI,Delivered
+ORD-10071,2026-01-09,Arjun Menon,Fitness Smartwatch,Mobile Devices,3,5187.23,Delhi,Debit Card,Delivered
+ORD-10241,2026-11-06,,27-inch Monitor,Peripherals,-5,16927.88,Kolkata,UPI,Cancelled
+ORD-10024,2026-07-13,Anika Reddy,27-inch Monitor,Peripherals,1,16934.89,Kolkata,Credit Card,Delivered
+ORD-10614,2025-06-04,Ananya Verma,Mechanical Keyboard,Accessories,2,4239.35,Kolkata,Credit Card,Shipped
+ORD-10585,2025-11-21,Manish Mishra,External SSD 1TB,Accessories,3,7291.51,Pune,Debit Card,Delivered
+ORD-10406,10-Jan-2025,Krishna Patel,Fitness Smartwatch,Mobile Devices,3,4795.01,Hyderabad,UPI,DELIVERED
+ORD-10108,2025-05-27,Kiara Gupta,Ergonomic Mouse,Accessories,3,1843.49,Mumbai,debit card,Delivered
+ORD-10059,2025-03-13,,Wi-Fi 6 Router,Accessories,2,4073.71,Kolkata,Net Banking,Delivered
+ORD-10850,2025-10-27,,Bluetooth Speaker,Audio,4,2836.41,Delhi,UPI,Delivered
+ORD-10954,2026-03-25,Deepak Nair,USB-C Fast Charger,Accessories,2,1323.75,Delhi,Cash,Delivered
+ORD-10981,2026-05-19,Meera Bose,Wi-Fi 6 Router,Accessories,5,3950.35,Mumbai,Cash,Delivered
+ORD-11111,2025/05/28,Manish Joshi,Ergonomic Mouse,Accessories,5,1892.1,hyderabad,UPI,Returned
+ORD-10221,2025-03-11,Deepak Gupta,USB-C Fast Charger,Accessories,2,1306.42,Kolkata,Cash,Shipped
+ORD-10732,2025-12-22,Kabir Patel,Mechanical Keyboard,Accessories,2,4259.73,Bhubaneswar,Debit Card,Delivered
+ORD-10824,2025-11-20,Amit Mohanty,Wireless Headphones,Audio,8,3392.11,Hyderabad,UPI,Delivered
+ORD-10911,2025-06-10,Pooja Joshi,Mechanical Keyboard,Accessories,5,4281.83,Chennai,UPI,PENDING
+ORD-10722,2025-03-19,Amit Kapoor,Smartphone,Mobile Devices,1,25602.46,Bhubaneswar,Net Banking,pending
+ORD-10696,2025-01-21,Karan Kulkarni,Fitness Smartwatch,Mobile Devices,2,5001.18,Bengaluru,Net Banking,Cancelled
+ORD-10969,2026-08-14,Shruti Verma,Wi-Fi 6 Router,Accessories,8,3781.62,Bengaluru,Credit Card,Returned
+ORD-10625,2026-03-02,Swati Kumar,Laptop,Computers,1,55242.92,Hyderabad,UPI,Delivered
+ORD-10368,2025-01-09,Amit Verma,All-in-One Printer,Peripherals,2,12176.14,Delhi,UPI,Returned
+ORD-10978,2026-08-23,Swati Kumar,27-inch Monitor,Peripherals,999,17142.89,Bhubaneswar,UPI,Delivered
+ORD-10537,2026-11-06,Anika Menon,All-in-One Printer,Peripherals,1,11519.09,Kolkata,Credit Card,Delivered
+ORD-10193,2026-09-14,Aditya Kulkarni,Laptop,Computers,-4,56863.65,Mumbai,Net Banking,Cancelled
+ORD-10055,2026-09-26,Shruti Kulkarni,Ergonomic Mouse,Accessories,8,1869.13,Kolkata,Credit Card,Delivered
+ORD-10536,2025-06-23,Neha Mohanty,HD Webcam,Peripherals,2,2537.85,Chennai,UPI,Delivered
+ORD-10662,10-Nov-2026,Riya Bose,Wireless Headphones,Audio,1,3544.33,Bengaluru,Debit Card,Delivered
+ORD-10057,2026-08-15,Riya Singh,USB-C Fast Charger,Accessories,1,1280.72,Delhi,UPI,Delivered
+ORD-10110,2025-05-23,Sneha Reddy,External SSD 1TB,Accessories,2,7371.97,Bengaluru,Credit Card,delivered
+ORD-10299,2026-08-17,Amit Padhi,27-inch Monitor,Peripherals,10,16909.9,Pune,COD,Delivered
+ORD-10290,10-Mar-2026,Rahul Verma,Bluetooth Speaker,Audio,1,2915.41,BHUBANESWAR,COD,Delivered
+ORD-10567,2026-11-03,Shruti Joshi,Mechanical Keyboard,Accessories,2,4315.6,Delhi,debit card,Delivered
+ORD-11141,2025-04-13,Rahul Sharma,HD Webcam,Peripherals,1,2608.31,Chennai,Credit Card,Delivered
+ORD-10480,2026-09-13,Kabir Choudhury,USB-C Fast Charger,Accessories,1,1354.6,Mumbai,UPI,Pending
+ORD-10353,2026-06-03,Aditya Malhotra,External SSD 1TB,Accessories,2,7622.35,Bhubaneswar,UPI,Delivered
+ORD-10886,2025-08-20,Atharv Kapoor,All-in-One Printer,Peripherals,2,12316.07,Bhubaneswar,Debit Card,Delivered
+ORD-10334,2025-07-29,Vihaan Kumar,HD Webcam,Peripherals,2,2414.27,Hyderabad,Credit Card,Delivered
+ORD-10667,2025-05-19,Karan Bose,Smartphone,,3,24199.13,Bhubaneswar,UPI,Cancelled
+ORD-10553,2025-09-08,Karan Menon,USB-C Fast Charger,Accessories,-1,1290.7,Pune,COD,Delivered
+ORD-10771,2026-01-24,Riya Patel,All-in-One Printer,Peripherals,2,12059.69,,Credit Card,Delivered
+ORD-10622,2025-12-05,Rohan Padhi,Smartphone,Mobile Devices,1,25823.08,Delhi,UPI,Returned
+ORD-10837,2025-07-18,Siddharth Nair,All-in-One Printer,Peripherals,8,12088.87,Mumbai,Credit Card,Delivered
+ORD-10454,2026-11-07,Krishna Menon,Mini Projector,Peripherals,4,14899.05,Bengaluru,Cash,Delivered
+ORD-10507,2026-02-17,Swati Sen,External SSD 1TB,Accessories,2,7571.48,Delhi,Debit Card,Delivered
+ORD-10412,2026-01-14,,Laptop,Computers,2,56388.58,Bengaluru,Debit Card,Delivered
+ORD-10539,2025-10-18,Rohan Bhat,Smartphone,Mobile Devices,1,25999.26,Bhubaneswar,Cash,Delivered
+ORD-11088,2026-01-28,Swati Das,Ergonomic Mouse,Accessories,4,1966.13,Bengaluru,Cash,Delivered
+ORD-10859,2026-05-06,Aadhya Verma,Bluetooth Speaker,Audio,4,2728.54,Bhubaneswar,Debit Card,Pending
+ORD-10591,2026-04-02,Ananya Padhi,Smartphone,Mobile Devices,2,24740.97,Kolkata,Credit Card,Delivered
+ORD-10199,2026-02-13,Ayaan Joshi,Wi-Fi 6 Router,Accessories,1,4035.01,Delhi,UPI,Cancelled
+ORD-11184,2025-11-03,Krishna Joshi,Wi-Fi 6 Router,Accessories,3,4054.44,Mumbai,UPI,Delivered
+ORD-10278,2026-05-13,Anika Agarwal,Android Tablet,Mobile Devices,1,19515.25,Kolkata,Cash,Delivered
+ORD-10197,2025-13-45,Swati Joshi,HD Webcam,Peripherals,2,2534.84,Mumbai,Credit Card,Cancelled
+ORD-10487,2025-02-15,Amit Patel,27-inch Monitor,Peripherals,2,16326.94,mumbai,Credit Card,Delivered
+ORD-10343,20/11/2025,Sneha Sharma,Smartphone,Mobile Devices,1,24005.24,Bengaluru,Cash,Delivered
+ORD-10211,2026-08-26,Arjun Rao,USB-C Fast Charger,Accessories,1,1293.69,Delhi,COD,Delivered
+ORD-10309,2025-06-11,Shaurya Das,Laptop,Computers,4,54148.13,delhi,Cash,Cancelled
+ORD-10775,2025-11-29,Kavita Bhat,Fitness Smartwatch,Mobile Devices,4,5231.24,CHENNAI,UPI,Delivered
+ORD-10443,2026-01-27,Amit Menon,Mini Projector,Peripherals,5,14555.06,Mumbai,UPI,Delivered
+ORD-11165,2025-09-04,Sneha Mishra,External SSD 1TB,Accessories,1,7587.97,Delhi,UPI,Pending
+ORD-11144,2025-11-03,Sneha Bose,Mechanical Keyboard,Accessories,8,4358.55,Bhubaneswar,UPI,Shipped
+ORD-10260,2025-05-24,Nikhil Kapoor,Mini Projector,Peripherals,1,14908.06,Bengaluru,Credit Card,Delivered
+ORD-10478,2025-11-18,Aditya Malhotra,Bluetooth Speaker,Audio,1,2855.23,Chennai,Credit Card,Delivered
+ORD-10313,2025-07-10,Rahul Mohanty,Fitness Smartwatch,Mobile Devices,2,5228.12,Hyderabad,UPI,Pending
+ORD-10248,2026-11-01,Sai Rao,All-in-One Printer,Peripherals,1,12241.5,Pune,UPI,Delivered
+ORD-11033,2025-11-15,Atharv Mohanty,HD Webcam,Peripherals,3,2493.04,Kolkata,COD,Delivered
+ORD-10011,2026-08-28,Reyansh Malhotra,Mini Projector,Peripherals,3,14233.76,Kolkata,UPI,Returned
+ORD-10148,2026-03-22,Atharv Das,Android Tablet,Mobile Devices,3,19054.1,Bengaluru,UPI,Delivered
+ORD-10994,2025-13-45,Arjun Padhi,Android Tablet,Mobile Devices,3,19045.59,KOLKATA,,Delivered
+ORD-10999,2025-04-01,Shaurya Sen,Fitness Smartwatch,Mobile Devices,2,4930.6,,Credit Card,Delivered
+ORD-10486,2025-09-18,Neha Padhi,Bluetooth Speaker,Audio,1,2781.56,Delhi,UPI,Pending
+ORD-10426,2025-12-29,Deepak Singh,All-in-One Printer,Peripherals,4,12498.08,Pune,UPI,Cancelled
+ORD-10332,2025-11-20,Kiara Kumar,All-in-One Printer,Peripherals,2,11638.91,Bengaluru,UPI,Pending
+ORD-10276,2025-06-20,Riya Padhi,Android Tablet,Mobile Devices,5,,Mumbai,Credit Card,Pending
+ORD-10753,2026-10-29,Deepak Verma,Android Tablet,Mobile Devices,1,20052.36,Mumbai,UPI,Cancelled
+ORD-11136,2025-08-21,Reyansh Sharma,Fitness Smartwatch,Mobile Devices,2,5089.7,Bengaluru,Cash,Cancelled
+ORD-10728,2026-09-07,Rohan Sen,Smartphone,Mobile Devices,1,24330.31,Chennai,UPI,Shipped
+ORD-10421,2025-02-10,Siddharth Joshi,Ergonomic Mouse,Accessories,3,1920.59,Mumbai,COD,Pending
+ORD-11071,2026-08-17,Aditya Gupta,HD Webcam,Peripherals,2,2514.13,Hyderabad,COD,Delivered
+ORD-10468,2025-04-29,Myra Bhat,Wireless Headphones,Audio,2,3459.82,Chennai,Cash,Delivered
+ORD-10372,2025-04-17,Myra Rao,HD Webcam,Peripherals,10,2568.01,Hyderabad,UPI,Delivered
+ORD-10209,2025-12-13,Anika Kumar,Laptop,Computers,4,54467.03,Bhubaneswar,Credit Card,Delivered
+ORD-10813,2026-03-12,Navya Iyer,Mini Projector,Peripherals,1,14525.73,hyderabad,Credit Card,Delivered
+ORD-10708,2025-06-21,Vikram Verma,Android Tablet,Mobile Devices,2,19700.77,pune,UPI,Delivered
+ORD-10136,04-25-2026,Swati Rao,Fitness Smartwatch,Mobile Devices,1,5174.96,Chennai,Net Banking,Delivered
+ORD-10366,2026-11-01,Atharv Nair,Wi-Fi 6 Router,Accessories,4,4059.44,Mumbai,COD,Shipped
+ORD-11000,2025-11-19,Diya Rao,Ergonomic Mouse,Accessories,2,1915.51,HYDERABAD,Credit Card,Delivered
+ORD-10962,27-Jan-2025,Manish Rao,Bluetooth Speaker,Audio,1,2815.89,Bhubaneswar,UPI,Pending
+ORD-10356,2025-12-24,Vivaan Mohanty,Mini Projector,Peripherals,1,15162.22,Hyderabad,UPI,Delivered
+ORD-10627,2025-07-31,Aditya Iyer,Android Tablet,Mobile Devices,1,19798.65,bhubaneswar,Credit Card,Delivered
+ORD-10789,2025-03-29,Priya Gupta,27-inch Monitor,Peripherals,2,16849.15,Hyderabad,UPI,Delivered
+ORD-10159,2026-10-17,Shaurya Mohanty,Ergonomic Mouse,Accessories,2,1883.05,Hyderabad,UPI,Pending
+ORD-10141,2025-04-28,Ayaan Das,27-inch Monitor,Peripherals,2,16700.98,Bengaluru,Credit Card,Delivered
+ORD-10580,2025-05-17,Kabir Menon,Bluetooth Speaker,Audio,2,2811.17,Pune,UPI,Delivered
+ORD-10466,2025-12-06,Nikhil Das,Wi-Fi 6 Router,Accessories,1,3792.81,Hyderabad,UPI,Cancelled
+ORD-10255,2025-09-12,Kiara Joshi,Mechanical Keyboard,Accessories,1,4346.66,,UPI,Delivered
+ORD-10680,2026-03-08,Kavita Patel,Wireless Headphones,Audio,2,3614.59,Kolkata,Debit Card,Delivered
+ORD-11084,2025-11-26,Aadhya Bhat,Smartphone,Mobile Devices,1,24460.71,Kolkata,Net Banking,Delivered
+ORD-10833,2026-06-22,Kiara Sharma,Smartphone,Mobile Devices,2,25756.33,chennai,UPI,Returned
+ORD-10298,2025-03-01,Swati Gupta,USB-C Fast Charger,Accessories,1,1324.98,Bengaluru,Debit Card,Delivered
+ORD-10066,2025-04-14,Kabir Malhotra,Laptop,Computers,2,55492.3,Delhi,Cash,Delivered
+ORD-10778,2025-08-06,Nikhil Singh,All-in-One Printer,Peripherals,3,11573.43,Bhubaneswar,Credit Card,Delivered
+ORD-10842,2025-11-06,Sai Mohanty,Fitness Smartwatch,Mobile Devices,3,5127.71,Kolkata,UPI,Delivered
+ORD-10865,2026/05/05,Kabir Choudhury,Bluetooth Speaker,Audio,2,2792.44,Bhubaneswar,UPI,Delivered
+ORD-10479,2026-03-23,Swati Das,Laptop,Computers,1,52648.28,Mumbai,Credit Card,Delivered
+ORD-10677,2025-12-12,Nikhil Agarwal,Laptop,Computers,3,57709.22,kolkata,Cash,Delivered
+ORD-10097,2025-10-02,Vikram Joshi,27-inch Monitor,Peripherals,3,15863.12,Bhubaneswar,UPI,Pending
+ORD-10185,2025-05-09,Deepak Sen,Laptop,Computers,5,55126.07,Delhi,debit card,Delivered
+ORD-10287,09-29-2025,Priya Nair,Wi-Fi 6 Router,Accessories,5,3900.6,pune,Credit Card,delivered
+ORD-10234,2026-04-30,Aditya Verma,Smartphone,Mobile Devices,3,24885.15,Hyderabad,UPI,Delivered
+ORD-10164,2026-01-18,Shaurya Bhat,Mechanical Keyboard,Accessories,1,4247.3,chennai,Cash,Delivered
+ORD-11147,2025-11-29,Priya Patel,Wi-Fi 6 Router,Accessories,3,4040.79,Bengaluru,UPI,Delivered
+ORD-10381,2026-09-12,,Android Tablet,Mobile Devices,1,0,Bhubaneswar,Debit Card,Delivered
+ORD-10222,02/02/2025,Swati Choudhury,External SSD 1TB,Accessories,3,7124.18,Bengaluru,Cash,Delivered
+ORD-11016,2026-05-26,Reyansh Menon,Bluetooth Speaker,Audio,1,2770.17,Delhi,UPI,Delivered
+ORD-10157,2026-10-03,Priya Kulkarni,Android Tablet,Mobile Devices,3,20361.77,Bengaluru,Credit Card,Delivered
+ORD-10740,2025-12-16,Vihaan Nair,Smartphone,Mobile Devices,3,25468.4,pune,UPI,Delivered
+ORD-11011,2025-02-25,Sneha Joshi,Laptop,Computers,1,52815.59,Bengaluru,credit card,Delivered
+ORD-11107,2025-13-45,Meera Sharma,Mini Projector,Peripherals,1,14270.77,Chennai,Credit Card,Cancelled
+ORD-10266,03-19-2025,Ishaan Mohanty,Wireless Headphones,Audio,2,-3840.53,Bhubaneswar,UPI,Delivered
+ORD-10200,2026-10-28,Vivaan Mishra,USB-C Fast Charger,Accessories,4,1344.71,,UPI,Delivered
+ORD-10245,02-25-2026,Karan Nair,Ergonomic Mouse,Accessories,1,1987.2,Hyderabad,COD,Delivered
+ORD-11020,28/07/2025,Saanvi Kapoor,27-inch Monitor,Peripherals,2,15931.2,Kolkata,Debit Card,Delivered
+ORD-10530,2026-04-22,Arjun Joshi,Fitness Smartwatch,Mobile Devices,2,4782.72,Chennai,Net Banking,Delivered
+ORD-10919,2025-08-26,Deepak Nair,Smartphone,Mobile Devices,3,25120.4,Hyderabad,UPI,Delivered
+ORD-10347,2026-09-29,Sai Rao,External SSD 1TB,Accessories,999,7680.79,Bhubaneswar,UPI,Returned
+ORD-10416,2026-03-17,Riya Joshi,Ergonomic Mouse,Accessories,3,1990.37,Hyderabad,UPI,Delivered
+ORD-10383,2025-12-18,Deepak Bose,Wireless Headphones,Audio,4,3369.56,Mumbai,UPI,Delivered
+ORD-10679,2025-10-12,Kabir Kumar,HD Webcam,Peripherals,5,2416.67,Mumbai,UPI,Delivered
+ORD-11003,2025-04-29,Nikhil Kulkarni,Wi-Fi 6 Router,Accessories,3,3775.75,mumbai,UPI,Cancelled
+ORD-10362,2026-03-25,Manish Mishra,Wireless Headphones,Audio,2,3541.18,Hyderabad,Cash,Delivered
+ORD-10491,2026-07-06,Kabir Mishra,Android Tablet,Mobile Devices,1,18789.98,Delhi,UPI,Delivered
+ORD-11195,2026-01-26,Sneha Bose,External SSD 1TB,Accessories,1,7809.81,Chennai,net banking,Delivered
+ORD-10912,2025-01-03,Sai Sen,Mechanical Keyboard,Accessories,4,4380.34,Chennai,upi,Delivered
+ORD-10423,2025-08-04,Saanvi Das,Bluetooth Speaker,Audio,2,2927.45,Mumbai,Debit Card,Delivered
+ORD-10671,2025-09-24,Shruti Kumar,Ergonomic Mouse,Accessories,1,1807.59,Delhi,UPI,Delivered
+ORD-10932,2026-07-12,Priya Mishra,Bluetooth Speaker,Audio,2,,Pune,UPI,Pending
+ORD-10971,2025-06-29,Neha Mishra,27-inch Monitor,Peripherals,2,16746.07,Kolkata,Debit Card,Delivered
+ORD-11034,2026-07-19,Ishaan Rao,Laptop,Computers,1,57611.35,Delhi,UPI,Delivered
+ORD-11070,2026-08-25,Diya Padhi,Fitness Smartwatch,Mobile Devices,3,4954.88,Delhi,Debit Card,Pending
+ORD-11192,2026-05-10,Vihaan Joshi,Bluetooth Speaker,Audio,4,2864.05,Pune,Credit Card,Pending
+ORD-10554,2026-05-02,Deepak Bose,Fitness Smartwatch,Mobile Devices,1,5169.02,Kolkata,UPI,Pending
+ORD-10893,2026-03-16,Priya Bose,Laptop,Computers,3,57182.46,chennai,UPI,Shipped
+ORD-10179,2026-08-04,Kavita Verma,Mini Projector,Peripherals,2,14887.92,Kolkata,UPI,Delivered
+ORD-10716,2025-01-27,Navya Reddy,Wi-Fi 6 Router,Accessories,2,3910.63,pune,UPI,Delivered
+ORD-10935,2025-06-02,Kavita Nair,27-inch Monitor,Peripherals,1,16120.42,Mumbai,UPI,Delivered
+ORD-10533,2025-08-07,Shruti Kapoor,Smartphone,Mobile Devices,3,24966.98,Delhi,Debit Card,Pending
+ORD-10359,2026-01-14,Reyansh Choudhury,Laptop,Computers,3,55285.68,Hyderabad,Debit Card,Delivered
+ORD-10902,2025-08-05,Sneha Gupta,Android Tablet,Mobile Devices,2,20082.55,Bhubaneswar,Net Banking,Delivered
+ORD-10089,2026-07-25,Rahul Mohanty,Mechanical Keyboard,Accessories,2,4368.85,Delhi,Cash,Shipped
+ORD-10674,2025-08-05,Amit Sen,External SSD 1TB,Accessories,5,7336.61,Pune,UPI,Delivered
+ORD-10329,2026-08-21,Ishaan Menon,Wireless Headphones,Audio,3,3332.89,Chennai,Net Banking,Delivered
+ORD-11145,2025-01-30,Krishna Agarwal,Wi-Fi 6 Router,Accessories,2,3781.53,Mumbai,Debit Card,Delivered
+ORD-11104,2025-12-06,Aadhya Bose,Mini Projector,Peripherals,3,14112.58,Chennai,UPI,Shipped
+ORD-10666,2026-03-15,Neha Kapoor,USB-C Fast Charger,Accessories,2,1267.6,Bhubaneswar,Credit Card,Delivered
+ORD-10618,2025-08-08,Krishna Sharma,Smartphone,Mobile Devices,1,26200.43,Kolkata,Credit Card,Delivered
+ORD-11183,2026-08-25,Riya Mishra,Android Tablet,,1,18786.76,Chennai,Cash,Delivered
+ORD-10333,2025-09-25,Myra Reddy,Ergonomic Mouse,Accessories,2,1946.51,Mumbai,UPI,Returned
+ORD-10267,2026-03-30,Myra Malhotra,Android Tablet,Mobile Devices,4,20029.66,Chennai,Debit Card,Delivered
+ORD-10060,2025-02-16,Reyansh Kapoor,Mechanical Keyboard,Accessories,1,4478.79,Bhubaneswar,Debit Card,Pending
+ORD-10307,2026-05-30,Siddharth Reddy,Wi-Fi 6 Router,Accessories,1,3947.41,Kolkata,UPI,Pending
+ORD-10786,2025-01-11,Kabir Joshi,Android Tablet,Mobile Devices,1,20443.63,Bengaluru,UPI,delivered
+ORD-10712,2025-06-17,Priya Gupta,Laptop,Computers,5,55819.76,Bhubaneswar,Debit Card,Cancelled
+ORD-11031,2025-09-03,Ayaan Kumar,Mini Projector,Peripherals,1,15022.53,Bengaluru,UPI,Delivered
+ORD-10635,2025-01-07,Kiara Gupta,All-in-One Printer,Peripherals,3,11822.49,bengaluru,Credit Card,Delivered
+ORD-10494,2026-03-18,Pari Sen,Wireless Headphones,Audio,10,3515,Pune,UPI,Delivered
+ORD-10809,2026-04-30,Anika Das,Android Tablet,Mobile Devices,3,20044.33,Chennai,Debit Card,Delivered
+ORD-10948,2025-11-08,Manish Iyer,Laptop,Computers,5,56212.06,Pune,Credit Card,Delivered
+ORD-10304,2025-02-21,Saanvi Verma,HD Webcam,Peripherals,1,2607.83,Delhi,UPI,Delivered
+ORD-10711,2025-04-28,Pooja Mohanty,Ergonomic Mouse,Accessories,1,1951.2,Hyderabad,Debit Card,Delivered
+ORD-10382,2025-08-04,Anika Iyer,External SSD 1TB,Accessories,1,7541.44,Delhi,Credit Card,Delivered
+ORD-10598,2025-10-11,Ayaan Choudhury,27-inch Monitor,Peripherals,4,16523.33,Delhi,UPI,Delivered
+ORD-10084,2025-06-17,Atharv Das,Wi-Fi 6 Router,Accessories,1,3763.75,Pune,Cash,Cancelled
+ORD-10130,2026-03-09,Ayaan Kulkarni,Mechanical Keyboard,Accessories,2,4428.66,Hyderabad,Cash,DELIVERED
+ORD-10673,02/12/2025,Vikram Nair,Bluetooth Speaker,Audio,2,2844.27,Mumbai,UPI,Delivered
+ORD-11010,2026-02-28,Rahul Choudhury,Mechanical Keyboard,Accessories,5,4155.8,BENGALURU,UPI,Delivered
+ORD-10980,2026-10-13,Neha Gupta,Ergonomic Mouse,Accessories,2,1858.46,Pune,Credit Card,Delivered
+ORD-10815,05/12/2025,Manish Agarwal,Wireless Headphones,Audio,10,3348.06,Bhubaneswar,UPI,Pending
+ORD-10261,2026-03-09,Priya Padhi,Mini Projector,Peripherals,1,14814.34,Kolkata,Net Banking,Delivered
+ORD-10772,2025-12-11,Manish Sen,Mini Projector,Peripherals,1,14785.73,Bengaluru,Cash,Shipped
+ORD-10590,2026-07-16,Nikhil Padhi,Bluetooth Speaker,Audio,2,,Pune,Debit Card,Delivered
+ORD-11137,2025-04-03,Kabir Agarwal,HD Webcam,Peripherals,1,2452.05,Bhubaneswar,UPI,Delivered
+ORD-10755,2026-09-23,Priya Rao,Mechanical Keyboard,Accessories,1,4243.2,Kolkata,Debit Card,Pending
+ORD-10139,2026-07-21,Reyansh Mohanty,Laptop,Computers,1,54215.41,Bengaluru,UPI,Delivered
+ORD-10293,2026-05-14,Shruti Padhi,Wi-Fi 6 Router,Accessories,4,4079.76,Pune,UPI,Delivered
+ORD-11006,2025-01-02,Atharv Iyer,USB-C Fast Charger,Accessories,8,1320.05,Kolkata,Debit Card,Delivered
+ORD-10142,07-04-2026,Swati Kumar,Mini Projector,Peripherals,4,15048.79,Bhubaneswar,Credit Card,Delivered
+ORD-10592,2025-06-12,Kiara Bose,External SSD 1TB,Accessories,1,7500.63,hyderabad,Cash,Delivered
+ORD-10448,2026-04-17,Pooja Kulkarni,27-inch Monitor,Peripherals,1,17102.17,Chennai,UPI,Delivered
+ORD-10873,2025-02-24,Krishna Bose,Ergonomic Mouse,Accessories,1,1841.97,Kolkata,Cash,Delivered
+ORD-10140,2025-01-12,Nikhil Mohanty,Wireless Headphones,Audio,4,3477.21,Bhubaneswar,Credit Card,Shipped
+ORD-10760,2026-08-30,Manish Agarwal,Laptop,Computers,1,56129.2,Bengaluru,UPI,SHIPPED
+ORD-10913,2026-02-23,Nikhil Kumar,Mechanical Keyboard,Accessories,1,4089.13,CHENNAI,UPI,Pending
+ORD-10225,2026-06-11,Shruti Mishra,USB-C Fast Charger,Accessories,1,1314.47,Kolkata,Credit Card,Returned
+ORD-10782,2025-10-14,Rohan Sen,Fitness Smartwatch,Mobile Devices,3,4859.91,Hyderabad,,Delivered
+ORD-10275,2025-08-31,Riya Sharma,27-inch Monitor,Peripherals,1,17218.26,Chennai,UPI,Delivered
+ORD-10324,2025-02-10,,Laptop,Computers,2,56876.61,Bengaluru,UPI,Delivered
+ORD-10668,2026-04-18,Myra Bose,Fitness Smartwatch,Mobile Devices,3,5228.07,Bengaluru,Cash,Cancelled
+ORD-10378,2025-06-09,Anika Das,Wireless Headphones,Audio,2,3384.86,Bhubaneswar,UPI,Delivered
+ORD-10621,2026-02-22,Vikram Agarwal,Mini Projector,Peripherals,1,14530.99,Bengaluru,Debit Card,Delivered
+ORD-10901,2026-10-03,Sai Iyer,USB-C Fast Charger,Accessories,5,0,chennai,UPI,Delivered
+ORD-11076,2026-07-06,Meera Bose,HD Webcam,Peripherals,2,2468.6,Hyderabad,Credit Card,Pending
+ORD-10669,2025-07-06,Ayaan Malhotra,External SSD 1TB,Accessories,2,7573.51,Delhi,Debit Card,Pending
+ORD-10723,2026-08-30,Manish Kulkarni,Laptop,Computers,4,56437.44,Kolkata,Credit Card,Pending
+ORD-10988,2025-04-18,Myra Mishra,HD Webcam,Peripherals,5,2586.19,Bhubaneswar,Credit Card,Delivered
+ORD-10535,30-Apr-2026,Krishna Reddy,USB-C Fast Charger,Accessories,3,1250.71,BHUBANESWAR,Credit Card,Delivered
+ORD-11054,2026-07-19,Shaurya Patel,All-in-One Printer,Peripherals,3,11763.31,Delhi,UPI,Pending
+ORD-10597,2026-10-15,Aadhya Padhi,Smartphone,Mobile Devices,1,24163.64,Bhubaneswar,UPI,Delivered
+ORD-10799,2025-01-18,Ananya Sen,Bluetooth Speaker,Audio,2,2668.46,Kolkata,Net Banking,Delivered
+ORD-11053,2026-04-13,Rahul Agarwal,External SSD 1TB,Accessories,2,7318.88,Mumbai,,Delivered
+ORD-10322,2026/08/16,Krishna Verma,Wireless Headphones,Audio,1,3470.13,Mumbai,Debit Card,Pending
+ORD-10803,2026-02-19,Pooja Padhi,Bluetooth Speaker,Audio,2,2706.49,Mumbai,Debit Card,Delivered
+ORD-10737,2025-03-12,Aditya Joshi,External SSD 1TB,,1,7212.41,Hyderabad,Cash,Delivered
+ORD-10915,2026-09-01,Shaurya Kapoor,Android Tablet,Mobile Devices,1,19656.96,Bengaluru,UPI,CANCELLED
+ORD-10351,2026-07-05,Nikhil Sharma,Wireless Headphones,Audio,10,3603.56,Pune,Cash,Delivered
+ORD-10040,2026-01-25,Arjun Malhotra,Laptop,Computers,2,53617.55,delhi,Credit Card,Shipped
+ORD-10031,2025-06-13,Ayaan Gupta,Bluetooth Speaker,Audio,3,2669.61,Mumbai,UPI,Delivered
+ORD-10243,2025-12-29,Rohan Mishra,Mechanical Keyboard,Accessories,2,4230.8,Mumbai,Debit Card,Delivered
+ORD-11036,2026-07-20,Kavita Nair,External SSD 1TB,Accessories,3,7328.33,Kolkata,COD,Delivered
+ORD-10137,2026-06-26,Kabir Nair,HD Webcam,Peripherals,1,2539.82,Chennai,Debit Card,Pending
+ORD-10311,2026-06-05,Ishaan Kulkarni,Wi-Fi 6 Router,Accessories,3,4086.67,Bhubaneswar,COD,Delivered
+ORD-11042,2025-05-01,Shaurya Agarwal,Laptop,Computers,2,55719.75,Pune,Cash,Delivered
+ORD-10693,2025-02-01,Sai Rao,USB-C Fast Charger,Accessories,2,1248.15,Hyderabad,UPI,Pending
+ORD-11102,2026-05-30,Sai Joshi,External SSD 1TB,Accessories,4,7660.38,Kolkata,Credit Card,Delivered
+ORD-10108,2025-05-27,Kiara Gupta,Ergonomic Mouse,Accessories,3,1843.49,Mumbai,debit card,Delivered
+ORD-10004,2025-10-09,Vihaan Bhat,Mini Projector,Peripherals,1,15013.65,Kolkata,COD,Delivered
+ORD-10112,2026-07-29,Nikhil Sen,Wireless Headphones,Audio,5,3559.05,,UPI,Delivered
+ORD-10652,02-19-2026,Reyansh Iyer,Mini Projector,Peripherals,3,14819.37,Hyderabad,Credit Card,Delivered
+ORD-11078,2025-12-20,Shruti Malhotra,Bluetooth Speaker,Audio,1,2777.23,Hyderabad,Credit Card,DELIVERED
+ORD-11066,2025-10-01,Aditya Sen,All-in-One Printer,,1,11750.53,Bengaluru,UPI,Delivered
+ORD-10972,2026-04-27,Sneha Reddy,Laptop,Computers,2,53209,Bhubaneswar,UPI,Delivered
+ORD-10363,2026-07-11,Atharv Kapoor,External SSD 1TB,Accessories,3,7709.67,Bengaluru,Debit Card,Delivered
+ORD-10945,2026-03-26,Neha Mohanty,Wi-Fi 6 Router,Accessories,4,999999.99,Chennai,UPI,Delivered
+ORD-10315,2026-09-02,Vihaan Joshi,Fitness Smartwatch,Mobile Devices,2,5096.14,mumbai,Cash,Delivered
+ORD-10998,2026-04-11,Reyansh Kapoor,Bluetooth Speaker,,5,2900.55,Pune,upi,Cancelled
+ORD-10320,2026-08-07,Pari Reddy,Mini Projector,Peripherals,3,14602.43,Bhubaneswar,debit card,Delivered
+ORD-11113,2026-11-02,Kabir Agarwal,Wireless Headphones,Audio,4,3439.6,delhi,Cash,Delivered
+ORD-10606,2025-10-20,Vikram Singh,USB-C Fast Charger,Accessories,2,1280.66,Mumbai,UPI,Delivered
+ORD-10006,2025-08-17,Ananya Bhat,Fitness Smartwatch,,1,4849.18,Hyderabad,UPI,Shipped
+ORD-10101,2025-11-19,Sai Mishra,Laptop,Computers,10,53695.49,Hyderabad,Credit Card,Pending
+ORD-10887,2026-06-20,Meera Kapoor,Wireless Headphones,Audio,3,3513.51,Pune,Net Banking,Delivered
+ORD-10552,2025-02-17,Anika Rao,Wireless Headphones,Audio,3,3582.91,PUNE,UPI,Delivered
+ORD-10645,2025/08/13,Anika Padhi,HD Webcam,Peripherals,1,2426.91,,UPI,Delivered
+ORD-10880,2025-05-02,Neha Mishra,Bluetooth Speaker,Audio,1,2702.71,Chennai,Debit Card,Delivered
+ORD-11043,2026-10-26,Kiara Nair,27-inch Monitor,Peripherals,4,16724.15,Bengaluru,debit card,Cancelled
+ORD-11097,2026-10-30,Neha Agarwal,27-inch Monitor,Peripherals,2,15756.89,Kolkata,UPI,Delivered
+ORD-10706,2025-09-20,Arjun Menon,Fitness Smartwatch,Mobile Devices,2,4990.12,Pune,Debit Card,Delivered
+ORD-10228,2026/05/13,Vikram Gupta,Smartphone,Mobile Devices,1,24266.16,Bhubaneswar,Credit Card,Delivered
+ORD-10702,2025-04-28,Saanvi Sharma,Smartphone,Mobile Devices,1,23846.64,Kolkata,Net Banking,Delivered
+ORD-10890,2026-03-30,Diya Bose,HD Webcam,Peripherals,1,2529.15,Pune,UPI,Delivered
+ORD-10693,2025-02-01,Sai Rao,USB-C Fast Charger,Accessories,2,1248.15,Hyderabad,UPI,Pending
+ORD-10102,2025-08-06,,Wi-Fi 6 Router,Accessories,1,3908.02,Chennai,DEBIT CARD,Delivered
+ORD-10067,2026-01-25,Kavita Sharma,Ergonomic Mouse,Accessories,1,1836.14,Mumbai,Net Banking,delivered
+ORD-10068,2025-10-12,Vihaan Mishra,Mini Projector,Peripherals,2,14306.56,Kolkata,UPI,Cancelled
+ORD-10377,2026-07-21,Navya Verma,External SSD 1TB,Accessories,2,7264.26,Mumbai,Credit Card,Returned
+ORD-10212,2026-07-22,Ayaan Rao,Mechanical Keyboard,Accessories,3,4428.51,MUMBAI,Credit Card,Delivered
+ORD-10013,2025-02-02,Rahul Verma,HD Webcam,Peripherals,1,2568.71,Hyderabad,UPI,Delivered
+ORD-10808,2026-01-13,Nikhil Malhotra,Mini Projector,Peripherals,2,15220.38,Kolkata,UPI,Delivered
+ORD-10701,2026-04-30,Vivaan Joshi,27-inch Monitor,Peripherals,1,16689.33,Chennai,UPI,CANCELLED
+ORD-10300,2026-07-10,Priya Rao,Ergonomic Mouse,Accessories,10,1860.81,Chennai,Cash,Delivered
+ORD-10543,2026-09-27,Krishna Bose,Wireless Headphones,Audio,3,3431.01,Delhi,Cash,Delivered
+ORD-11030,2026-09-16,Krishna Mishra,Wi-Fi 6 Router,Accessories,1,3962.77,Chennai,Debit Card,Delivered
+ORD-11121,2026-10-28,,All-in-One Printer,Peripherals,2,12408.81,Chennai,UPI,Pending
+ORD-10784,10/10/2025,Vikram Kumar,Wi-Fi 6 Router,Accessories,2,3718.77,Kolkata,Cash,Delivered
+ORD-10644,2026-05-15,Atharv Sharma,Bluetooth Speaker,Audio,3,2839.16,Bhubaneswar,,Delivered
+ORD-10599,2026-06-18,Manish Joshi,Ergonomic Mouse,Accessories,4,1888.79,BHUBANESWAR,Credit Card,Pending
+ORD-10597,2026-10-15,Aadhya Padhi,Smartphone,Mobile Devices,1,24163.64,Bhubaneswar,UPI,Delivered
+ORD-10573,2026-06-15,Pari Kulkarni,USB-C Fast Charger,Accessories,3,1299.93,Bhubaneswar,UPI,Delivered
+ORD-10738,2026-06-03,Rahul Kumar,HD Webcam,Peripherals,2,2375.85,Bengaluru,Credit Card,Delivered
+ORD-11167,2026-08-21,Aadhya Malhotra,HD Webcam,Peripherals,3,2623.19,Pune,Debit Card,Delivered
+ORD-10399,2026-10-15,Sneha Das,All-in-One Printer,Peripherals,2,11780.45,Delhi,UPI,Shipped
+ORD-10615,2025-08-25,Reyansh Kulkarni,27-inch Monitor,Peripherals,3,16449.96,Pune,Credit Card,Shipped
+ORD-11081,2026-07-11,Kabir Singh,HD Webcam,Peripherals,4,2601.45,Chennai,CREDIT CARD,Returned
+ORD-10274,2025-04-06,Sneha Rao,Mini Projector,Peripherals,1,13845.43,Bhubaneswar,Debit Card,Delivered
+ORD-10430,2025-06-08,Rahul Patel,Ergonomic Mouse,Accessories,1,1857.76,Pune,UPI,Delivered
+ORD-10363,2026-07-11,Atharv Kapoor,External SSD 1TB,Accessories,3,7709.67,Bengaluru,Debit Card,Delivered
+ORD-10238,2025-07-14,Kavita Rao,All-in-One Printer,Peripherals,4,12187.58,Bhubaneswar,UPI,Delivered
+ORD-10482,2025-04-29,Vivaan Agarwal,Ergonomic Mouse,Accessories,2,1953.48,Chennai,Debit Card,Delivered
+ORD-10003,2025-01-26,Aarav Choudhury,27-inch Monitor,Peripherals,2,15764.2,mumbai,UPI,Shipped
+ORD-10007,2025-05-23,Navya Kumar,Ergonomic Mouse,Accessories,4,1881.76,Chennai,Cash,Delivered
+ORD-10483,2026-01-30,Manish Padhi,Bluetooth Speaker,Audio,1,2743.4,chennai,Credit Card,Delivered
+ORD-10312,2025-03-24,Sai Kumar,Android Tablet,Mobile Devices,5,19791.65,Mumbai,Net Banking,Delivered
+ORD-11073,2025-13-45,Sai Gupta,Wi-Fi 6 Router,Accessories,2,3767.71,Hyderabad,Net Banking,Returned
+ORD-11120,2025-13-45,Reyansh Malhotra,External SSD 1TB,Accessories,5,7268.18,Mumbai,Debit Card,DELIVERED
+ORD-10925,2025-09-28,Diya Sen,Android Tablet,Mobile Devices,1,18934.57,Delhi,UPI,Delivered
+ORD-10661,2026-08-01,Saanvi Malhotra,Ergonomic Mouse,Accessories,2,1834.65,HYDERABAD,UPI,Delivered
+ORD-10937,2025-05-26,Kavita Bose,27-inch Monitor,Peripherals,1,16388.16,Pune,Credit Card,Returned
+ORD-10216,2025-01-08,Reyansh Nair,27-inch Monitor,Peripherals,1,15870.87,Hyderabad,Debit Card,Delivered
+ORD-10440,10-01-2025,,Android Tablet,Mobile Devices,4,20372.97,Bhubaneswar,CASH,Delivered
+ORD-10028,2026-08-27,Riya Patel,Smartphone,Mobile Devices,1,24757.49,Chennai,Cash,Pending
+ORD-10059,2025-03-13,,Wi-Fi 6 Router,Accessories,2,4073.71,Kolkata,Net Banking,Delivered
+ORD-10431,31-Aug-2025,Pari Kapoor,Bluetooth Speaker,Audio,3,2914.13,Chennai,Credit Card,Delivered
+ORD-10429,2026-09-28,Atharv Bose,Laptop,Computers,2,55220.3,Mumbai,Debit Card,Shipped
+ORD-10848,25/02/2025,Neha Joshi,USB-C Fast Charger,Accessories,1,1249.15,Mumbai,UPI,Delivered
+ORD-10528,2026-11-02,Rohan Mohanty,Smartphone,Mobile Devices,3,25123.16,MUMBAI,UPI,Pending
+ORD-10527,2026-09-14,Swati Menon,Mini Projector,Peripherals,1,14443.83,Chennai,UPI,Delivered
+ORD-10797,2026-05-18,Pari Kulkarni,Laptop,Computers,1,56670.47,bengaluru,Debit Card,Delivered
+ORD-10989,2025-06-14,Amit Singh,Laptop,Computers,1,52641.44,Kolkata,Credit Card,Pending
+ORD-10355,2025-05-16,Saanvi Sen,Wi-Fi 6 Router,Accessories,2,3855.16,mumbai,UPI,Pending
+ORD-11095,2026-01-31,Ishaan Bose,HD Webcam,Peripherals,2,2420.98,Hyderabad,UPI,Delivered
+ORD-11059,2026-06-05,Kiara Iyer,27-inch Monitor,Peripherals,1,16449.18,Chennai,Credit Card,Cancelled
+ORD-10257,2025-07-14,Kavita Verma,Smartphone,Mobile Devices,2,26074.5,Chennai,Credit Card,Delivered
+ORD-10292,2026-11-09,Diya Gupta,27-inch Monitor,Peripherals,2,16126.43,Mumbai,Debit Card,Cancelled
+ORD-10026,2025-08-14,Ishaan Kumar,External SSD 1TB,Accessories,1,7584.85,Chennai,net banking,Delivered
+ORD-10337,2025-09-29,Arjun Reddy,Smartphone,Mobile Devices,4,25847.42,Hyderabad,UPI,Delivered
+ORD-11014,2026-01-06,Aadhya Bose,Wireless Headphones,Audio,2,3515.95,Kolkata,UPI,Delivered
+ORD-10048,2026-07-04,Manish Nair,Fitness Smartwatch,Mobile Devices,1,4898.12,,Debit Card,Delivered
+ORD-10319,03/05/2025,Ananya Sharma,Smartphone,Mobile Devices,1,24949.93,Bhubaneswar,COD,Returned
+ORD-10107,2026-04-15,Kavita Rao,Android Tablet,Mobile Devices,4,19491.89,Bhubaneswar,UPI,Delivered
+ORD-10947,2026-04-25,Rohan Choudhury,Wi-Fi 6 Router,Accessories,3,3905.63,Delhi,COD,Delivered
+ORD-10056,2026-01-06,Aadhya Verma,Wireless Headphones,Audio,8,3639.44,pune,UPI,Delivered
+ORD-10568,2025-01-06,Ishaan Kapoor,USB-C Fast Charger,Accessories,4,1268.24,Pune,Net Banking,Delivered
+ORD-10214,2026-08-26,Navya Mohanty,Laptop,Computers,2,56960.21,Mumbai,Credit Card,Delivered
+ORD-10121,2025-05-22,Ishaan Kapoor,HD Webcam,Peripherals,1,2438,Chennai,UPI,Cancelled
+ORD-10611,2026-07-08,Meera Kumar,Ergonomic Mouse,Accessories,1,1812.18,Mumbai,CREDIT CARD,Delivered
+ORD-10756,2026-07-06,Pari Bose,27-inch Monitor,Peripherals,2,16590.6,Pune,UPI,Delivered
+ORD-10603,2025-10-09,Sai Mohanty,External SSD 1TB,Accessories,,7849.75,Mumbai,Cash,Delivered
+ORD-10073,2026-01-15,Kabir Kumar,Mechanical Keyboard,Accessories,1,4313.93,Pune,Credit Card,Delivered
+ORD-10411,2025-02-06,Ishaan Kapoor,Mini Projector,Peripherals,1,14091.75,,UPI,Pending
+ORD-10908,2025-06-27,Kavita Bhat,Ergonomic Mouse,Accessories,2,1837.24,DELHI,Cash,Cancelled
+ORD-10812,2025-12-19,Shaurya Sen,27-inch Monitor,Peripherals,3,16642.03,Hyderabad,Debit Card,Pending
+ORD-10549,2025-07-23,Pari Iyer,Android Tablet,Mobile Devices,1,18533.47,Kolkata,Credit Card,Delivered
+ORD-10433,2025-07-01,Arjun Menon,Laptop,Computers,2,54311.28,Kolkata,Cash,Pending
+ORD-10278,2026-05-13,Anika Agarwal,Android Tablet,Mobile Devices,1,19515.25,Kolkata,Cash,Delivered
+ORD-10424,2025-09-13,,Fitness Smartwatch,Mobile Devices,3,5090.26,Bengaluru,COD,Delivered
+ORD-10899,2025-04-12,Riya Das,27-inch Monitor,Peripherals,4,16041.45,Bengaluru,UPI,Pending
+ORD-10600,2026-05-12,Neha Mohanty,Ergonomic Mouse,Accessories,5,1838.07,Kolkata,Credit Card,Delivered
+ORD-10610,2025-11-24,,External SSD 1TB,Accessories,2,7401.09,Pune,UPI,Delivered
+ORD-11023,2025-05-15,Priya Bhat,HD Webcam,Peripherals,1,2451.36,Chennai,UPI,Shipped
+ORD-10582,2026-06-28,Vikram Rao,Wireless Headphones,Audio,999,3489.24,Chennai,UPI,Delivered
+ORD-10326,2025-03-25,Shruti Sharma,Wi-Fi 6 Router,Accessories,2,-2541.68,Bengaluru,UPI,Delivered
+ORD-10583,2026-07-27,Priya Mishra,Bluetooth Speaker,Audio,1,2876.03,Mumbai,UPI,Delivered
+ORD-11009,2026-04-19,Shruti Singh,Smartphone,Mobile Devices,2,23949.2,Bhubaneswar,Net Banking,Delivered
+ORD-10317,2025-08-29,Diya Joshi,Smartphone,Mobile Devices,5,24037.55,Pune,Net Banking,Delivered
+ORD-10672,2026-01-24,Ananya Nair,Bluetooth Speaker,Audio,4,2860.45,Delhi,CASH,Delivered
+ORD-10904,11-08-2026,Karan Kulkarni,Mechanical Keyboard,Accessories,8,4316.53,Chennai,Debit Card,Delivered
+ORD-10574,2026-04-21,Ishaan Kulkarni,Laptop,Computers,3,52420.62,Delhi,UPI,Delivered
+ORD-10742,2026-03-07,Ananya Sen,Fitness Smartwatch,Mobile Devices,2,4930.15,delhi,UPI,Pending
+ORD-11068,2025-10-17,Kabir Kulkarni,Smartphone,Mobile Devices,1,23767.09,hyderabad,Debit Card,Pending
+ORD-10707,2026-01-13,Vihaan Patel,Wi-Fi 6 Router,Accessories,3,3754.87,Mumbai,UPI,Delivered
+ORD-10594,2026-04-06,Deepak Mishra,Wireless Headphones,Audio,3,3620.76,Mumbai,UPI,Delivered
+ORD-10061,2026-11-09,Riya Menon,USB-C Fast Charger,Accessories,2,1286.45,Hyderabad,Credit Card,Pending
+ORD-10434,2026-02-27,Manish Padhi,External SSD 1TB,Accessories,1,7726.08,Bhubaneswar,Net Banking,Delivered
+ORD-11079,07/12/2025,Sneha Iyer,Mechanical Keyboard,Accessories,4,4187.04,Mumbai,Credit Card,Pending
+ORD-10093,2025-08-23,Shruti Verma,Bluetooth Speaker,Audio,1,2891.55,Chennai,Debit Card,Pending
+ORD-10939,2025-03-03,Pari Iyer,Wi-Fi 6 Router,Accessories,3,3760.91,Pune,UPI,Pending
+ORD-10356,2025-12-24,Vivaan Mohanty,Mini Projector,Peripherals,1,15162.22,Hyderabad,UPI,Delivered
+ORD-10352,2025-08-07,Priya Agarwal,Smartphone,Mobile Devices,4,24468.12,Bengaluru,COD,Returned
+ORD-11019,22/02/2025,Amit Reddy,Wi-Fi 6 Router,Accessories,-1,3806.38,Mumbai,UPI,Returned
+ORD-10281,2026-02-15,Arjun Padhi,Smartphone,Mobile Devices,2,25195.38,Hyderabad,UPI,Pending
+ORD-10794,2025-09-04,Amit Reddy,External SSD 1TB,Accessories,2,7453.24,Chennai,Debit Card,Delivered
+ORD-10495,2025-03-13,Navya Joshi,Android Tablet,Mobile Devices,2,20396.22,Bengaluru,Credit Card,Delivered
+ORD-10360,10-19-2025,Anika Nair,Android Tablet,Mobile Devices,1,18549.33,Bhubaneswar,Debit Card,Delivered
+ORD-11129,2025-13-45,Riya Das,Wi-Fi 6 Router,Accessories,,3991.65,Chennai,UPI,Returned
+ORD-10595,2025-09-23,Vikram Mohanty,Ergonomic Mouse,Accessories,2,1957.21,Hyderabad,UPI,Delivered
+ORD-10909,2026-07-20,Pari Joshi,Wi-Fi 6 Router,Accessories,8,4084.79,Chennai,Net Banking,Delivered
+ORD-11032,2025-06-12,Myra Reddy,Mini Projector,Peripherals,2,14246.54,Bengaluru,UPI,Pending
+ORD-10719,2026-01-20,Krishna Sen,Bluetooth Speaker,Audio,1,2880.05,Delhi,COD,Delivered
+ORD-10589,2026-03-13,Diya Das,HD Webcam,Peripherals,1,2490.18,Bhubaneswar,Net Banking,Delivered
+ORD-10110,2025-05-23,Sneha Reddy,External SSD 1TB,Accessories,2,7371.97,Bengaluru,Credit Card,delivered
+ORD-10183,2025-03-12,Kiara Mishra,External SSD 1TB,Accessories,3,7626.37,Pune,UPI,pending
+ORD-10821,2025-08-25,,27-inch Monitor,Peripherals,1,17264.42,Hyderabad,Debit Card,Delivered
+ORD-10515,2025-06-28,Diya Singh,External SSD 1TB,Accessories,1,7608.43,Chennai,Debit Card,DELIVERED
+ORD-10111,2025-09-10,Ayaan Malhotra,Wireless Headphones,Audio,2,3325.01,Bhubaneswar,UPI,Delivered
+ORD-10371,2026-11-11,Aditya Mishra,All-in-One Printer,Peripherals,1,12123.05,Delhi,credit card,Pending
+ORD-10459,2025-03-13,Ishaan Padhi,27-inch Monitor,Peripherals,4,16432.72,Mumbai,Credit Card,Shipped
+ORD-10240,2025-04-10,Meera Menon,Wireless Headphones,Audio,4,3363.95,Kolkata,Debit Card,Delivered
+ORD-10849,2026-07-21,Priya Menon,Bluetooth Speaker,Audio,10,2677.96,Delhi,Credit Card,Pending
+ORD-11101,2025-05-10,Rahul Patel,27-inch Monitor,Peripherals,1,16119.17,Mumbai,UPI,CANCELLED
+ORD-11138,2026-03-21,Arjun Nair,Mini Projector,Peripherals,3,14243.44,Kolkata,Credit Card,Cancelled
+ORD-10205,2025-05-04,Diya Kulkarni,Fitness Smartwatch,Mobile Devices,,-1836.15,Pune,Debit Card,Cancelled
+ORD-11115,2025-03-18,Kiara Mishra,Laptop,Computers,3,57483,Pune,COD,Delivered
+ORD-10993,2025-10-23,Rahul Mishra,Bluetooth Speaker,Audio,1,2740.6,Bengaluru,UPI,Delivered
+ORD-10262,2025-07-07,Saanvi Sen,Bluetooth Speaker,Audio,1,2689.21,Bhubaneswar,UPI,Delivered
+ORD-10542,2026-10-11,Aditya Verma,Ergonomic Mouse,Accessories,5,1921.09,Delhi,UPI,Delivered
+ORD-10858,2026-04-26,Swati Agarwal,Bluetooth Speaker,Audio,1,2891.98,Kolkata,Debit Card,Shipped
+ORD-10910,2025-03-18,Aarav Padhi,Mini Projector,Peripherals,2,14787.45,Pune,Credit Card,Delivered
+ORD-10340,2026-10-23,Karan Choudhury,Mechanical Keyboard,Accessories,1,4408.02,Chennai,Debit Card,Delivered
+ORD-10724,2026-10-05,Manish Joshi,27-inch Monitor,Peripherals,3,16824.57,Bhubaneswar,UPI,RETURNED
+ORD-10599,2026-06-18,Manish Joshi,Ergonomic Mouse,Accessories,4,1888.79,BHUBANESWAR,Credit Card,Pending
+ORD-10529,2025-11-26,Nikhil Padhi,Wi-Fi 6 Router,Accessories,1,3817.38,,Net Banking,Pending
+ORD-10184,2026-06-30,Ayaan Sharma,All-in-One Printer,Peripherals,1,11804.98,Bengaluru,Debit Card,Delivered
+ORD-10138,2025-09-15,Vikram Kumar,External SSD 1TB,Accessories,3,7251.92,Bhubaneswar,UPI,Cancelled
+ORD-10975,2026-03-29,,External SSD 1TB,Accessories,1,7628.88,Bhubaneswar,UPI,Delivered
+ORD-11082,2026-01-22,Vihaan Choudhury,Smartphone,Mobile Devices,10,25767.91,Bengaluru,Debit Card,Cancelled
+ORD-10524,2025-08-04,,USB-C Fast Charger,Accessories,2,1344.65,Bengaluru,Credit Card,Delivered
+ORD-10081,25/06/2025,Aarav Mohanty,Ergonomic Mouse,Accessories,1,1876.26,Chennai,Net Banking,Delivered
+ORD-10546,2025-08-29,Ishaan Bhat,All-in-One Printer,Peripherals,2,11836.41,Pune,UPI,Cancelled
+ORD-10863,2025-02-22,Aditya Iyer,External SSD 1TB,,2,7181.06,Delhi,Credit Card,Cancelled
+ORD-10827,09-Jul-2025,Deepak Sharma,Mechanical Keyboard,Accessories,3,4196.3,kolkata,UPI,Cancelled
+ORD-10030,2025-01-07,Saanvi Menon,Bluetooth Speaker,Audio,4,2766.34,Hyderabad,Credit Card,Delivered
+ORD-11040,2025-04-27,Manish Bose,Bluetooth Speaker,Audio,2,2708.6,Chennai,Debit Card,DELIVERED
+ORD-10853,2026-05-18,Deepak Kulkarni,All-in-One Printer,Peripherals,1,11674.94,Chennai,Credit Card,Delivered
+ORD-10472,2025-09-29,Meera Nair,Ergonomic Mouse,Accessories,1,1931.91,Pune,Credit Card,Delivered
+ORD-10991,2026-02-26,Navya Agarwal,Ergonomic Mouse,Accessories,5,1847.39,Kolkata,CREDIT CARD,Delivered
+ORD-10166,2026-07-07,Sai Das,Bluetooth Speaker,Audio,-5,2667.12,Pune,Net Banking,Delivered
+ORD-10249,2026-10-24,Atharv Verma,USB-C Fast Charger,Accessories,4,1240,Mumbai,UPI,Delivered
+ORD-10308,2026-06-28,Kiara Patel,Wireless Headphones,Audio,1,3425.72,pune,Debit Card,Delivered
+ORD-10850,2025-10-27,,Bluetooth Speaker,Audio,4,2836.41,Delhi,UPI,Delivered
+ORD-10524,2025-08-04,,USB-C Fast Charger,Accessories,2,1344.65,Bengaluru,Credit Card,Delivered
+ORD-10335,2025-11-18,Pooja Malhotra,HD Webcam,Peripherals,3,2445.68,Bengaluru,Debit Card,Delivered
+ORD-10098,2025-03-09,Sneha Kapoor,USB-C Fast Charger,Accessories,10,1247.85,chennai,UPI,Returned
+ORD-10534,2026-06-08,Shruti Reddy,Ergonomic Mouse,Accessories,1,1866.88,Kolkata,Debit Card,Delivered
+ORD-11050,2026-05-10,Karan Malhotra,HD Webcam,Peripherals,1,2575.15,delhi,Credit Card,Delivered
+ORD-10875,2025-06-02,Navya Verma,All-in-One Printer,Peripherals,5,12446.25,Bhubaneswar,UPI,DELIVERED
+ORD-10869,2026-05-19,Swati Kumar,Mechanical Keyboard,Accessories,2,4491.22,Chennai,UPI,Delivered
+ORD-10747,2026-10-13,Siddharth Kumar,All-in-One Printer,Peripherals,10,11907.28,Kolkata,upi,Delivered
+ORD-10616,2026-01-28,Anika Bose,27-inch Monitor,Peripherals,1,16425.16,Hyderabad,COD,Delivered
+ORD-11190,2025-07-23,Aarav Das,Bluetooth Speaker,Audio,1,2711.29,Mumbai,UPI,Delivered
+ORD-10303,2025-02-28,Kavita Nair,Laptop,Computers,5,56164.29,Bengaluru,UPI,Pending
+ORD-10050,2026-01-23,,Mini Projector,Peripherals,4,14830.36,Bengaluru,Debit Card,DELIVERED
+ORD-10389,2025-09-15,Atharv Menon,HD Webcam,Peripherals,1,2412.46,Delhi,Net Banking,Cancelled
+ORD-10236,2026-04-30,Arjun Malhotra,Bluetooth Speaker,Audio,1,2832.52,Kolkata,COD,Pending
+ORD-10907,2025-09-03,Nikhil Patel,Laptop,Computers,5,56023.84,Chennai,Debit Card,Delivered
+ORD-10773,2025-01-30,Rohan Verma,Bluetooth Speaker,Audio,1,2856.88,KOLKATA,Credit Card,Delivered
+ORD-10306,04/05/2026,Nikhil Reddy,Mechanical Keyboard,Accessories,8,4170.41,Pune,UPI,Delivered
+ORD-10885,2026-09-26,Priya Kulkarni,Mechanical Keyboard,Accessories,1,4347.93,Bhubaneswar,Debit Card,Returned
+ORD-11002,2025-11-28,Shaurya Mishra,Wireless Headphones,Audio,3,3468.9,Chennai,Credit Card,Delivered
+ORD-10250,2025-04-11,Diya Bose,Wi-Fi 6 Router,Accessories,2,3768.05,Kolkata,UPI,Delivered
+ORD-11024,22-Oct-2025,Neha Choudhury,27-inch Monitor,Peripherals,1,16083.2,Bhubaneswar,Cash,Pending
+ORD-10072,2025-06-16,Kabir Choudhury,Smartphone,Mobile Devices,5,24388.5,Pune,Net Banking,Delivered
+ORD-10095,2025-11-20,Amit Malhotra,USB-C Fast Charger,Accessories,2,1327.42,Mumbai,Credit Card,Returned
+ORD-11161,2025-03-22,Sai Reddy,Mini Projector,Peripherals,1,14313.53,Bhubaneswar,UPI,Delivered
+ORD-10034,2025-10-12,Priya Malhotra,HD Webcam,Peripherals,1,2377.57,Hyderabad,CASH,Delivered
+ORD-10835,2025-10-17,Sneha Iyer,All-in-One Printer,Peripherals,3,12450.3,Pune,Debit Card,Pending
+ORD-10449,2025-12-25,Swati Patel,HD Webcam,Peripherals,2,2480.06,Mumbai,COD,Delivered
+ORD-10446,2025-08-16,Myra Joshi,Wireless Headphones,Audio,2,3558.6,Bengaluru,UPI,Shipped
+ORD-11179,2025-06-11,,Ergonomic Mouse,Accessories,1,1887.36,bengaluru,Debit Card,DELIVERED
+ORD-10862,2025-07-08,Swati Kapoor,Smartphone,Mobile Devices,1,25801.65,Bengaluru,Credit Card,Delivered
+ORD-10739,2026-10-26,Manish Singh,Mechanical Keyboard,Accessories,1,4365.44,Chennai,UPI,Delivered
+ORD-10078,2025-03-15,Saanvi Iyer,Android Tablet,Mobile Devices,10,18562.54,Pune,UPI,CANCELLED
+ORD-10085,2026-04-19,Vihaan Nair,Bluetooth Speaker,Audio,,2853.63,Pune,UPI,Delivered
+ORD-10586,2026-03-30,Manish Mohanty,Mini Projector,Peripherals,3,-3341.76,Chennai,UPI,Delivered
+ORD-10083,2025-09-08,Pari Sharma,Android Tablet,Mobile Devices,1,19449.08,,UPI,Delivered
+ORD-10458,2025-10-13,Ayaan Rao,Mini Projector,Peripherals,1,13997.94,Bengaluru,Credit Card,Delivered
+ORD-10856,2026-08-11,,Wireless Headphones,Audio,1,3504.77,Delhi,Debit Card,Delivered
+ORD-10437,2025-12-07,Karan Kumar,Mechanical Keyboard,Accessories,2,4470.22,Chennai,Credit Card,Delivered
+ORD-10637,2025-11-02,Deepak Nair,Fitness Smartwatch,Mobile Devices,1,4992.43,Kolkata,UPI,Cancelled
+ORD-10974,2026/10/30,Saanvi Kumar,Laptop,Computers,2,,Mumbai,COD,Delivered
+ORD-10405,2026-07-29,Rahul Verma,Mini Projector,Peripherals,1,14553.7,Mumbai,Cash,Delivered
+ORD-11090,2026-02-25,Reyansh Nair,Mechanical Keyboard,Accessories,3,4208.55,Chennai,UPI,Pending
+ORD-10683,2026-04-27,Riya Patel,All-in-One Printer,Peripherals,1,12383.51,Mumbai,Cash,Delivered
+ORD-11189,11-06-2025,Meera Patel,HD Webcam,Peripherals,3,2421.47,Bengaluru,Debit Card,Delivered
+ORD-10105,2026-02-10,Meera Menon,27-inch Monitor,Peripherals,4,16162.33,KOLKATA,Cash,Delivered
+ORD-10584,2026-09-02,Atharv Gupta,Ergonomic Mouse,Accessories,1,,Hyderabad,Credit Card,Delivered
+ORD-10655,2025-05-11,Aarav Das,Mechanical Keyboard,Accessories,4,4174.63,Bhubaneswar,UPI,Delivered
+ORD-10063,2025-10-24,Neha Das,Smartphone,Mobile Devices,2,25566.9,Pune,UPI,Delivered
+ORD-10282,2025-03-02,Reyansh Rao,Smartphone,Mobile Devices,2,25575.21,Delhi,Credit Card,Delivered
+ORD-10717,2025-11-16,Atharv Menon,HD Webcam,Peripherals,2,,Bhubaneswar,UPI,Delivered
+ORD-10239,2025-04-07,Priya Gupta,HD Webcam,Peripherals,3,2552.96,Bengaluru,UPI,Delivered
+ORD-10224,2025-03-14,Swati Malhotra,Android Tablet,Mobile Devices,3,19702.19,Pune,UPI,Delivered
+ORD-10146,2025-04-25,Kavita Kapoor,Smartphone,Mobile Devices,2,24750.95,Bhubaneswar,Debit Card,Returned
+ORD-11166,2026-05-25,Krishna Kumar,Ergonomic Mouse,Accessories,1,1980.82,Mumbai,Credit Card,cancelled
+ORD-10374,2025-09-28,Vikram Das,Wireless Headphones,Audio,1,3426.98,Delhi,Debit Card,Delivered
+ORD-10119,2026-01-06,Sneha Mishra,USB-C Fast Charger,Accessories,1,1328.04,Kolkata,UPI,Delivered
+ORD-10876,2026-07-31,Reyansh Kulkarni,Mechanical Keyboard,Accessories,1,4172.94,Mumbai,COD,Delivered
+ORD-10251,2025-03-04,Rahul Gupta,USB-C Fast Charger,Accessories,1,1252.29,Mumbai,Net Banking,Delivered
+ORD-10440,10-01-2025,,Android Tablet,Mobile Devices,4,20372.97,Bhubaneswar,CASH,Delivered
+ORD-10010,2025-03-31,Krishna Malhotra,HD Webcam,Peripherals,3,2488.4,Delhi,UPI,Delivered
+ORD-10450,2025-11-09,Krishna Mishra,27-inch Monitor,Peripherals,1,15846.48,Kolkata,Net Banking,Pending
+ORD-11199,2025-10-30,Aadhya Patel,Wi-Fi 6 Router,Accessories,2,3819.33,Pune,Credit Card,Delivered
+ORD-10390,2025-02-22,Kiara Mishra,Mechanical Keyboard,Accessories,4,4222.75,Mumbai,Debit Card,Cancelled
+ORD-10678,2026-01-24,Manish Kapoor,All-in-One Printer,Peripherals,3,12439.73,Pune,Debit Card,Pending
+ORD-10985,2026-02-23,Kiara Kulkarni,HD Webcam,Peripherals,2,2458.36,Chennai,Credit Card,shipped
+ORD-10558,2026-03-01,Ayaan Kulkarni,Bluetooth Speaker,Audio,1,2788.6,Hyderabad,UPI,DELIVERED
+ORD-10461,2025-12-26,Pari Bose,Wi-Fi 6 Router,Accessories,4,3738.17,Hyderabad,UPI,Delivered
+ORD-11151,2026-01-19,Priya Nair,Wireless Headphones,Audio,2,3437.6,Chennai,credit card,Delivered
+ORD-10145,2025-12-15,Nikhil Sharma,All-in-One Printer,Peripherals,3,-2111.55,Pune,Credit Card,Delivered
+ORD-10502,2025-11-04,Ishaan Reddy,Laptop,Computers,2,57471.01,Bhubaneswar,Credit Card,Pending
+ORD-11154,09-08-2025,Aarav Bhat,Android Tablet,Mobile Devices,3,18757.35,Chennai,Cash,Delivered
+ORD-10540,2026-06-12,Karan Joshi,Ergonomic Mouse,Accessories,1,1864.4,Pune,Cash,Delivered
+ORD-10178,2025-09-04,Ananya Joshi,Mini Projector,Peripherals,1,14758,Delhi,UPI,Pending
+ORD-11121,2026-10-28,,All-in-One Printer,Peripherals,2,12408.81,Chennai,UPI,Pending
+ORD-10757,2025-13-45,Pooja Kulkarni,Wi-Fi 6 Router,Accessories,1,3803,Chennai,Net Banking,Delivered
+ORD-10632,2026-08-13,Aarav Padhi,All-in-One Printer,Peripherals,999,11850.61,Chennai,UPI,Pending
+ORD-10951,2026-05-28,Kabir Gupta,Wireless Headphones,Audio,5,3520.74,Pune,UPI,Cancelled
+ORD-10008,2025-04-15,Rohan Bhat,All-in-One Printer,Peripherals,3,12082.28,Chennai,Credit Card,Delivered
+ORD-10856,2026-08-11,,Wireless Headphones,Audio,1,3504.77,Delhi,Debit Card,Delivered
+ORD-10922,2026-04-10,Pooja Padhi,Wireless Headphones,Audio,1,3538.57,Bengaluru,COD,Delivered
+ORD-10358,2025-09-08,Diya Sen,Smartphone,Mobile Devices,1,24530.65,Bengaluru,Debit Card,Delivered
+ORD-10330,2026-08-02,Kavita Rao,27-inch Monitor,Peripherals,1,15914.79,Kolkata,,Shipped
+ORD-10765,2025-10-13,Pooja Kulkarni,Smartphone,Mobile Devices,1,24865.49,Hyderabad,UPI,Delivered
+ORD-10906,2025-06-10,Sai Mohanty,Ergonomic Mouse,Accessories,1,1878.82,MUMBAI,COD,Delivered
+ORD-10259,2026-04-05,Anika Reddy,Wireless Headphones,Audio,1,3483.97,Hyderabad,Credit Card,Delivered
+ORD-10950,2025-10-06,Amit Bose,Mini Projector,Peripherals,8,14210.05,Chennai,UPI,Delivered
+ORD-10975,2026-03-29,,External SSD 1TB,Accessories,1,7628.88,Bhubaneswar,UPI,Delivered
+ORD-10843,2025-01-15,Neha Gupta,Android Tablet,Mobile Devices,3,20398.37,Hyderabad,UPI,Delivered
+ORD-10650,2026-02-03,Karan Mishra,Android Tablet,Mobile Devices,2,18973.2,Mumbai,UPI,Delivered
+ORD-10905,2025-03-25,Reyansh Sharma,External SSD 1TB,Accessories,3,7500.86,Kolkata,Credit Card,Delivered
+ORD-10526,2026-08-17,Neha Verma,Wireless Headphones,Audio,1,3671.96,KOLKATA,UPI,Delivered
+ORD-10888,2026-01-25,Priya Patel,Bluetooth Speaker,Audio,1,2670.88,Kolkata,UPI,Returned
+ORD-10713,2025-11-15,Priya Joshi,All-in-One Printer,Peripherals,2,12025.45,Bengaluru,UPI,Delivered
+ORD-10817,2026-04-10,Vihaan Rao,All-in-One Printer,Peripherals,3,11740.41,chennai,UPI,delivered
+ORD-11188,2026-04-13,Arjun Sharma,Wi-Fi 6 Router,Accessories,1,3975.83,Mumbai,Debit Card,Delivered
+ORD-10441,2025-06-13,Riya Menon,Fitness Smartwatch,Mobile Devices,2,4832.73,Kolkata,Credit Card,Delivered
+ORD-10532,2026-03-29,Nikhil Das,Ergonomic Mouse,Accessories,1,1941.84,Bengaluru,Net Banking,Cancelled
+ORD-10227,2025-10-13,Rahul Patel,Bluetooth Speaker,Audio,3,2801.33,Delhi,Credit Card,Delivered
+ORD-10229,2025-08-08,Myra Das,Fitness Smartwatch,Mobile Devices,1,5084.72,Pune,Net Banking,Delivered
+ORD-11085,2025-07-13,Manish Iyer,Ergonomic Mouse,Accessories,10,1945.13,Delhi,Cash,Delivered
+ORD-10213,2025-08-24,Karan Singh,Smartphone,Mobile Devices,1,24869.25,Chennai,debit card,Delivered
+ORD-10080,2026-10-13,Vivaan Nair,Fitness Smartwatch,Mobile Devices,1,4957.4,Mumbai,UPI,Delivered
+ORD-10149,2025-06-11,Myra Mishra,Wi-Fi 6 Router,Accessories,1,3854.44,Pune,UPI,Delivered
+ORD-10846,2025-10-08,Sai Malhotra,Laptop,Computers,2,55476.54,Bhubaneswar,Debit Card,Delivered
+ORD-10768,2026-04-21,Diya Das,Ergonomic Mouse,Accessories,1,1844.78,mumbai,CREDIT CARD,Pending
+ORD-10940,2025-06-19,Neha Mishra,All-in-One Printer,Peripherals,4,12549.93,Bengaluru,UPI,Pending
+ORD-10134,2026-01-26,Kavita Padhi,Ergonomic Mouse,Accessories,3,1948.03,Pune,COD,Delivered
+ORD-10851,2025-05-10,Aarav Bose,Fitness Smartwatch,Mobile Devices,2,5246.05,Pune,Debit Card,delivered
+ORD-10409,2025-06-02,Priya Choudhury,Mini Projector,Peripherals,3,14256.23,Bengaluru,Credit Card,Delivered
+ORD-11126,2025-11-21,Krishna Malhotra,Bluetooth Speaker,Audio,2,2728.73,Bengaluru,UPI,Cancelled
+ORD-10508,2025-10-30,Pari Singh,Bluetooth Speaker,Audio,2,2809.4,Delhi,UPI,Delivered
+ORD-10992,2026-05-23,Reyansh Gupta,Android Tablet,Mobile Devices,3,19141.93,Pune,COD,Delivered
+ORD-10505,2026-02-23,Pooja Kumar,Laptop,,1,52926.83,Bhubaneswar,COD,Delivered
+ORD-10731,2025-02-12,Vivaan Kumar,Smartphone,Mobile Devices,5,25940.88,Kolkata,COD,Delivered
+ORD-10348,2026-07-31,Riya Patel,HD Webcam,Peripherals,3,2514.31,Pune,credit card,Cancelled
+ORD-10387,2026-06-02,Sneha Patel,Bluetooth Speaker,Audio,1,2857.69,Bengaluru,Net Banking,Delivered
+ORD-10001,2026-10-17,Vivaan Kapoor,Fitness Smartwatch,Mobile Devices,1,4939.85,Bengaluru,Cash,Cancelled
+ORD-10361,11/06/2025,Aditya Mohanty,Laptop,Computers,1,53631.4,Bengaluru,UPI,Cancelled
+ORD-11181,2026-03-29,Kavita Patel,Bluetooth Speaker,Audio,2,2851.97,Delhi,Credit Card,Delivered
+ORD-10476,2026-03-21,Swati Verma,Ergonomic Mouse,Accessories,1,1947.61,Bhubaneswar,Debit Card,Delivered
+ORD-10845,2025-05-10,Ananya Padhi,Wi-Fi 6 Router,Accessories,1,3883.68,Kolkata,UPI,Delivered
+ORD-10839,2025-08-21,,Ergonomic Mouse,Accessories,1,1987.5,Chennai,UPI,Delivered
+ORD-10819,2025-11-10,Vihaan Sharma,HD Webcam,Peripherals,1,2602.71,Bengaluru,UPI,Delivered
+ORD-10173,2025-04-25,Sneha Reddy,Mini Projector,Peripherals,1,14371.36,Pune,UPI,Returned
+ORD-10451,2025-08-22,Arjun Gupta,Mechanical Keyboard,Accessories,,4315.23,Chennai,UPI,Delivered
+ORD-10126,2025-04-23,Riya Nair,All-in-One Printer,Peripherals,3,11518.81,Bhubaneswar,UPI,Delivered
+ORD-10694,2025-09-11,Rahul Verma,External SSD 1TB,Accessories,3,,Kolkata,Cash,Delivered
+ORD-10531,2026-03-29,Karan Gupta,Wi-Fi 6 Router,Accessories,1,3742.34,Chennai,Credit Card,Delivered
+ORD-10091,2025-11-29,Reyansh Gupta,Smartphone,Mobile Devices,3,25263.08,Pune,Credit Card,Cancelled
+ORD-10412,2026-01-14,,Laptop,Computers,2,56388.58,Bengaluru,Debit Card,Delivered
+ORD-10182,2026-05-13,Krishna Das,Laptop,Computers,1,57627.38,Chennai,UPI,Shipped
+ORD-10714,2025-04-21,Sai Kapoor,Smartphone,Mobile Devices,2,24674.96,Pune,credit card,Delivered
+ORD-10415,2025-06-01,Krishna Rao,USB-C Fast Charger,Accessories,1,1341.05,Kolkata,Credit Card,Delivered
+ORD-10252,2026-02-17,Siddharth Rao,Ergonomic Mouse,Accessories,2,1940.18,Delhi,upi,Delivered
+ORD-10070,2026-10-13,Swati Singh,Mechanical Keyboard,Accessories,2,4100.11,Chennai,UPI,cancelled
+ORD-10132,07-Mar-2025,Sneha Sen,Smartphone,Mobile Devices,2,25595.33,Kolkata,Credit Card,Delivered
+ORD-10301,2025-03-04,Siddharth Kulkarni,All-in-One Printer,Peripherals,1,12240.77,Bengaluru,UPI,Delivered
+ORD-10725,2025-09-06,Ananya Kumar,Wireless Headphones,Audio,1,3358.24,Pune,UPI,Delivered
+ORD-10327,2026-03-06,Sai Sharma,Mini Projector,Peripherals,1,14947.04,Bhubaneswar,Net Banking,Delivered
+ORD-10610,2025-11-24,,External SSD 1TB,Accessories,2,7401.09,Pune,UPI,Delivered
+ORD-10860,2026/03/28,Arjun Kapoor,Bluetooth Speaker,Audio,1,2685.08,Kolkata,UPI,Delivered
+ORD-10500,2026-11-11,Ayaan Das,Bluetooth Speaker,Audio,2,2863.19,chennai,Credit Card,Delivered
+ORD-10721,2025-07-23,Vivaan Padhi,27-inch Monitor,Peripherals,0,0,hyderabad,Cash,Pending
+ORD-11004,2026-02-18,Amit Kumar,External SSD 1TB,Accessories,2,7141.37,Bhubaneswar,COD,Delivered
+ORD-10496,2026/11/12,Krishna Mohanty,Laptop,Computers,3,53041.45,Bhubaneswar,,Delivered
+ORD-11163,2026-01-27,Meera Sen,Wireless Headphones,Audio,3,3379.23,Bengaluru,COD,Delivered
+ORD-10339,2025-05-15,Manish Sharma,Bluetooth Speaker,Audio,1,2741.66,Kolkata,Net Banking,Cancelled
+ORD-10422,2026-01-02,Nikhil Reddy,External SSD 1TB,Accessories,5,7589.84,Chennai,UPI,DELIVERED
+ORD-10165,2025-06-15,Vihaan Kapoor,USB-C Fast Charger,Accessories,1,1280.63,Bhubaneswar,Credit Card,Cancelled
+ORD-10029,2025-10-12,Neha Sharma,Android Tablet,Mobile Devices,2,20406.34,Chennai,Debit Card,Delivered
+ORD-10517,2026-08-06,Vihaan Verma,Wi-Fi 6 Router,Accessories,1,3766.81,delhi,UPI,Delivered
+ORD-10194,2026-03-10,Vivaan Gupta,Ergonomic Mouse,Accessories,10,0,chennai,UPI,Pending
+ORD-11047,2026-06-06,Aarav Agarwal,Mechanical Keyboard,Accessories,1,4217.17,Bhubaneswar,UPI,Delivered
+ORD-10847,2025-02-16,Aditya Patel,Mini Projector,Peripherals,1,13814.66,Mumbai,UPI,Returned
+ORD-10170,2025-11-28,Pooja Das,Bluetooth Speaker,Audio,1,2695.62,Pune,Debit Card,Delivered
+ORD-10428,2026-02-21,Arjun Gupta,Wireless Headphones,Audio,3,3459.07,Delhi,UPI,Delivered
+ORD-10653,2025-06-19,Krishna Agarwal,Wi-Fi 6 Router,Accessories,2,3891.79,Delhi,UPI,Delivered
+ORD-10174,2026-01-07,Kiara Kapoor,27-inch Monitor,Peripherals,1,,Chennai,UPI,Delivered
+ORD-10519,2026-02-20,Kavita Malhotra,Ergonomic Mouse,Accessories,3,1962.57,Bengaluru,Credit Card,Delivered
+ORD-11005,2026-06-11,Neha Malhotra,Mechanical Keyboard,Accessories,1,4396.92,Chennai,Credit Card,Delivered
+ORD-11132,03-12-2025,Neha Malhotra,USB-C Fast Charger,Accessories,2,1334.2,HYDERABAD,Debit Card,Delivered
+ORD-10492,2025-07-21,Kavita Nair,Fitness Smartwatch,Mobile Devices,3,4944.51,Bengaluru,UPI,Delivered
+ORD-10074,2025-12-30,Anika Nair,USB-C Fast Charger,Accessories,1,1240.36,Bengaluru,Credit Card,Delivered
+ORD-11046,2025-10-26,Vihaan Mohanty,Mini Projector,Peripherals,1,14702.32,Mumbai,Debit Card,Cancelled
+ORD-10588,2026-06-01,Vikram Singh,27-inch Monitor,Peripherals,2,16155.15,Bengaluru,Debit Card,Delivered
+ORD-10658,2025-01-28,Anika Padhi,Mechanical Keyboard,Accessories,2,4093.7,,Credit Card,Delivered
+ORD-10235,2025-09-06,Riya Padhi,Bluetooth Speaker,Audio,1,2815.84,Chennai,UPI,Delivered
+ORD-10215,2025-08-14,Ishaan Kumar,External SSD 1TB,Accessories,1,7459.31,Kolkata,UPI,Pending
+ORD-10163,2025-06-06,Vihaan Nair,Mini Projector,Peripherals,1,14037.83,bengaluru,UPI,Delivered
+ORD-10133,2026-01-30,Vihaan Padhi,Bluetooth Speaker,Audio,1,2685.64,Pune,Debit Card,Delivered
+ORD-10844,2026-07-01,Swati Kumar,External SSD 1TB,Accessories,2,7468.14,Kolkata,Debit Card,Delivered
+ORD-11116,2026-04-26,Nikhil Choudhury,HD Webcam,Peripherals,1,2388.05,MUMBAI,Net Banking,Delivered
+ORD-11193,2025-04-20,Karan Padhi,Smartphone,Mobile Devices,2,24437.33,Bengaluru,DEBIT CARD,Returned
+ORD-10186,2025-05-12,Sneha Iyer,27-inch Monitor,Peripherals,-5,16830.96,Pune,Debit Card,Delivered
+ORD-10042,2026-01-03,Myra Malhotra,Wireless Headphones,Audio,1,3444.54,Bhubaneswar,COD,Delivered
+ORD-10109,2025-09-29,Karan Bhat,All-in-One Printer,Peripherals,1,12518.71,Mumbai,Cash,DELIVERED
+ORD-10934,2026-10-26,Sneha Malhotra,Smartphone,Mobile Devices,1,23998.71,Bhubaneswar,Debit Card,Delivered
+ORD-10569,2025-04-20,Diya Verma,USB-C Fast Charger,Accessories,2,1349.19,Delhi,UPI,Delivered
+ORD-10705,2026-04-22,Sneha Mohanty,Bluetooth Speaker,Audio,3,2691.94,Chennai,Credit Card,Delivered
+ORD-11058,2026-09-06,Ananya Menon,Mechanical Keyboard,Accessories,5,4231.89,Kolkata,UPI,Delivered
+ORD-10866,2025-04-27,,Mini Projector,Peripherals,,14287.63,Bengaluru,UPI,Delivered
+ORD-10484,2026-08-14,Myra Agarwal,Bluetooth Speaker,Audio,1,2683.26,Hyderabad,Cash,Pending
+ORD-10469,2025-09-25,Manish Patel,Wireless Headphones,Audio,3,3544.56,Bhubaneswar,Debit Card,Delivered
+ORD-10025,2026-03-06,Amit Patel,Smartphone,Mobile Devices,4,23969.14,Kolkata,Debit Card,Returned
+ORD-10715,2026-08-16,Manish Nair,Mechanical Keyboard,Accessories,2,4102.72,Chennai,Credit Card,Delivered
+ORD-10736,15-Jan-2026,Vihaan Kumar,Android Tablet,Mobile Devices,2,19651.07,Bhubaneswar,UPI,Delivered
+ORD-10923,2025-03-14,Vikram Patel,Mechanical Keyboard,Accessories,1,4241.36,Bhubaneswar,Debit Card,Delivered
+ORD-11056,2026-01-28,Ananya Padhi,Ergonomic Mouse,Accessories,1,1958.89,Chennai,UPI,Delivered
+ORD-10367,2026-06-26,Arjun Bose,USB-C Fast Charger,Accessories,3,1325.58,Mumbai,COD,Delivered
+ORD-10918,2025-02-03,Myra Das,HD Webcam,Peripherals,3,2438.95,Mumbai,UPI,Pending
+ORD-11098,2025-06-05,Ishaan Choudhury,Wireless Headphones,Audio,2,3511.24,delhi,Cash,Delivered
+ORD-10384,2025-07-28,Deepak Mohanty,Laptop,Computers,2,55460.91,Mumbai,Credit Card,Delivered
+ORD-10455,2025-07-17,Meera Iyer,External SSD 1TB,Accessories,1,7608.91,Kolkata,UPI,Pending
+ORD-10265,2025-09-13,Meera Kapoor,Smartphone,Mobile Devices,999,25842.63,Bhubaneswar,UPI,Delivered
+ORD-10826,2026-07-03,Shruti Agarwal,Bluetooth Speaker,Audio,2,2819.97,Bengaluru,UPI,Delivered
+ORD-10233,2026-08-14,Amit Gupta,All-in-One Printer,Peripherals,1,11666.53,Mumbai,Credit Card,Shipped
+ORD-10445,2026-04-27,Sai Patel,27-inch Monitor,Peripherals,2,-1087.47,Pune,Credit Card,Shipped
+ORD-10396,2025-01-04,Rahul Mohanty,Laptop,Computers,3,55398.72,Hyderabad,Credit Card,Delivered
+ORD-10807,2026-08-19,Diya Agarwal,Smartphone,Mobile Devices,10,24142.65,Delhi,Net Banking,Delivered
+ORD-10177,2025-03-01,Myra Verma,Fitness Smartwatch,Mobile Devices,3,5101.26,Mumbai,Credit Card,Delivered
+ORD-10019,2026-09-09,Manish Mohanty,All-in-One Printer,Peripherals,0,11727.26,kolkata,UPI,Delivered
+ORD-10355,2025-05-16,Saanvi Sen,Wi-Fi 6 Router,Accessories,2,3855.16,mumbai,UPI,Pending
+ORD-10766,2026-04-07,,Smartphone,Mobile Devices,1,25497.26,Bhubaneswar,UPI,Delivered
+ORD-10889,2026-04-07,Shruti Padhi,Bluetooth Speaker,Audio,1,999999.99,bengaluru,Credit Card,Delivered
+ORD-10596,2025-09-11,Nikhil Sen,USB-C Fast Charger,Accessories,3,1313.81,,Debit Card,Returned
+ORD-10062,2025-08-22,Navya Verma,External SSD 1TB,Accessories,1,7295.34,Mumbai,Credit Card,Returned
+ORD-10273,2025-01-16,Siddharth Patel,Ergonomic Mouse,Accessories,2,1904.77,Bhubaneswar,Debit Card,Delivered
+ORD-11173,2026-04-16,Myra Singh,Wi-Fi 6 Router,Accessories,4,3753.11,Chennai,Net Banking,Delivered
+ORD-10279,2026-05-08,Rohan Kumar,Mechanical Keyboard,Accessories,1,4480.06,Bengaluru,Credit Card,Delivered
+ORD-10920,2025-10-23,Arjun Iyer,Wi-Fi 6 Router,Accessories,3,3796.51,Bhubaneswar,Debit Card,Delivered
+ORD-10695,2025-07-24,Amit Nair,USB-C Fast Charger,Accessories,2,-1578.75,Hyderabad,Credit Card,Cancelled
+ORD-10369,2026-07-22,Kiara Singh,Android Tablet,Mobile Devices,2,19996.43,Chennai,Credit Card,Shipped
+ORD-10970,2025-02-11,Swati Malhotra,Laptop,Computers,1,55416.41,,UPI,Shipped
+ORD-10894,2025-11-09,Ishaan Sen,All-in-One Printer,Peripherals,2,12441.49,Delhi,debit card,Delivered
+ORD-10941,2025-11-11,Kiara Sen,USB-C Fast Charger,Accessories,8,1253.48,Delhi,Credit Card,Delivered
+ORD-10781,2025-12-15,Aarav Singh,All-in-One Printer,Peripherals,1,11475.94,Bhubaneswar,Debit Card,Delivered
+ORD-10840,05/01/2026,Saanvi Mohanty,Wi-Fi 6 Router,Accessories,1,3923.63,Bengaluru,Cash,Delivered
+ORD-10548,2025-08-19,Pari Bhat,HD Webcam,Peripherals,999,2481.08,Pune,UPI,Delivered
+ORD-10963,2025-04-04,Pooja Menon,Laptop,Computers,1,57374.1,Bengaluru,Net Banking,Delivered
+ORD-10689,2026-10-28,Pari Rao,27-inch Monitor,Peripherals,1,16423.23,Mumbai,Credit Card,Returned
+ORD-10984,2025-12-23,Vikram Reddy,All-in-One Printer,Peripherals,,12368.23,Chennai,Credit Card,Cancelled
+ORD-10457,2025-13-45,Karan Verma,Laptop,Computers,3,56356.87,Mumbai,UPI,Cancelled
+ORD-10394,2025-10-11,Rahul Bhat,Fitness Smartwatch,Mobile Devices,3,5079.93,Pune,COD,Delivered
+ORD-10676,2025-12-01,Pooja Bose,USB-C Fast Charger,Accessories,3,1292.4,Mumbai,Net Banking,Pending
+ORD-10997,2025-02-07,Anika Malhotra,Android Tablet,Mobile Devices,2,19391.56,Delhi,UPI,Delivered
+ORD-10729,2025-05-04,Ayaan Verma,Android Tablet,Mobile Devices,4,20199.12,Kolkata,Credit Card,Delivered
+ORD-10420,2026-01-09,Atharv Agarwal,Android Tablet,Mobile Devices,1,20287.73,Pune,Cash,Delivered
+ORD-10376,2025-04-20,Rohan Padhi,27-inch Monitor,Peripherals,2,16801.39,chennai,UPI,Pending
+ORD-10413,2026-08-20,Riya Gupta,All-in-One Printer,Peripherals,1,12035.6,Pune,UPI,Delivered
+ORD-10075,2025-08-03,Kavita Sharma,Bluetooth Speaker,Audio,2,2937.46,Mumbai,UPI,Delivered
+ORD-11169,2025-08-26,Nikhil Bhat,27-inch Monitor,Peripherals,3,15773.63,Mumbai,Credit Card,Delivered
+ORD-10944,2025-10-23,Priya Das,Fitness Smartwatch,Mobile Devices,1,4998.8,Chennai,Debit Card,Shipped
+ORD-10501,2025-05-08,Rahul Kumar,27-inch Monitor,Peripherals,1,16290.67,Hyderabad,UPI,Delivered
+ORD-10874,2025-06-05,Sai Rao,External SSD 1TB,Accessories,1,7675.55,bengaluru,Debit Card,Delivered
+ORD-10617,2025-06-06,Vikram Reddy,USB-C Fast Charger,Accessories,2,999999.99,Kolkata,credit card,Delivered
+ORD-10115,2026-08-22,Pooja Mishra,Laptop,Computers,1,55928.6,Bengaluru,Credit Card,Returned
+ORD-10418,2025-02-12,Aadhya Kumar,Fitness Smartwatch,Mobile Devices,8,5083.45,Kolkata,UPI,Delivered
+ORD-10602,2025-09-02,Aditya Padhi,HD Webcam,Peripherals,1,2538.84,Mumbai,Debit Card,Delivered
+ORD-10605,2025-03-21,Saanvi Sen,Wi-Fi 6 Router,Accessories,3,3892.57,Bhubaneswar,Credit Card,Delivered
+ORD-10090,2025-08-13,Karan Choudhury,Mini Projector,Peripherals,1,14166.47,Mumbai,UPI,Delivered
+ORD-10900,2025-08-01,Reyansh Nair,Laptop,Computers,1,55420.65,Delhi,Debit Card,Shipped
+ORD-11196,2026-08-09,Neha Patel,27-inch Monitor,Peripherals,5,16589.96,Chennai,Cash,Delivered
+ORD-10754,2025-10-04,Navya Malhotra,Android Tablet,Mobile Devices,1,19464.81,Pune,UPI,Shipped
+ORD-10499,2025-11-18,Diya Gupta,27-inch Monitor,Peripherals,1,16986.78,,Credit Card,Cancelled
+ORD-10959,2025-11-27,Arjun Gupta,Wi-Fi 6 Router,Accessories,2,3879.45,Kolkata,Debit Card,Delivered
+ORD-10966,2026-08-25,Sai Reddy,External SSD 1TB,Accessories,1,7214.97,mumbai,debit card,Pending
+ORD-10964,2025-08-23,Aditya Mohanty,Wireless Headphones,Audio,1,3414.22,Hyderabad,COD,Shipped
+ORD-10012,2026-03-09,Aditya Padhi,Wi-Fi 6 Router,Accessories,2,3983.09,Hyderabad,Debit Card,Pending
+ORD-10397,2025-12-08,Rahul Verma,Smartphone,,1,24644.23,Mumbai,Debit Card,Returned
+ORD-10868,2026-02-15,Myra Iyer,Mini Projector,Peripherals,3,14165.16,Pune,Net Banking,DELIVERED
+ORD-10556,2025-03-16,Vikram Sharma,External SSD 1TB,Accessories,1,7673.71,Delhi,UPI,Delivered
+ORD-10043,2025-12-19,Pooja Reddy,USB-C Fast Charger,Accessories,4,1250.8,Bengaluru,Cash,Delivered
+ORD-10168,2025-01-01,Sneha Agarwal,Android Tablet,Mobile Devices,1,20159.11,Hyderabad,UPI,Delivered
+ORD-10417,2025-05-11,Pari Malhotra,Android Tablet,Mobile Devices,2,18541.22,Hyderabad,UPI,Cancelled
+ORD-10577,2025-09-13,Vikram Sen,All-in-One Printer,Peripherals,2,12107.03,Pune,Debit Card,Shipped
+ORD-10268,2026-07-18,Neha Nair,Android Tablet,Mobile Devices,2,19402.49,Chennai,Net Banking,Cancelled
+ORD-11109,2026-04-13,Amit Malhotra,All-in-One Printer,Peripherals,1,12358.32,Chennai,Credit Card,Shipped
+ORD-10427,28/07/2026,Ayaan Nair,Mechanical Keyboard,Accessories,1,4490.3,Bhubaneswar,upi,Delivered
+ORD-10691,2026-10-30,Kabir Bose,USB-C Fast Charger,Accessories,3,1263.9,Pune,Cash,Pending
+ORD-10545,2025-04-06,Siddharth Gupta,USB-C Fast Charger,Accessories,2,1307.52,Pune,UPI,Cancelled
+ORD-11170,2026-04-18,Kavita Sen,Ergonomic Mouse,Accessories,1,1926.45,Hyderabad,Debit Card,Delivered
+ORD-10675,2026-04-11,Kavita Mohanty,Android Tablet,Mobile Devices,1,18691.25,Bhubaneswar,COD,Delivered
+ORD-10690,2025-03-12,Rahul Reddy,All-in-One Printer,Peripherals,4,12107.71,Pune,Credit Card,Delivered
+ORD-11100,2025-02-07,Pooja Joshi,Mini Projector,Peripherals,1,13923.3,Delhi,UPI,Delivered
+ORD-10345,2025-01-10,Diya Choudhury,Smartphone,Mobile Devices,2,25597.71,Chennai,UPI,Delivered
+ORD-10160,2026-06-04,Myra Sen,27-inch Monitor,Peripherals,2,16649.74,Mumbai,UPI,Pending
+ORD-10967,2025-01-22,Diya Kapoor,Wi-Fi 6 Router,Accessories,1,4042.24,Delhi,UPI,Delivered
+ORD-10258,2026-07-04,Anika Patel,27-inch Monitor,Peripherals,1,16323.28,Bengaluru,UPI,Delivered
+ORD-10926,2026-10-03,Deepak Bhat,Mini Projector,Peripherals,2,14791.03,Bengaluru,,Pending
+ORD-10336,2025-09-02,Shruti Gupta,HD Webcam,Peripherals,1,2436.67,Hyderabad,Credit Card,Delivered
+ORD-10016,2025-08-12,Kiara Mishra,Smartphone,Mobile Devices,2,24191.09,Hyderabad,Debit Card,returned
+ORD-10986,2025-12-08,Sai Reddy,External SSD 1TB,Accessories,999,7597.44,kolkata,UPI,Delivered
+ORD-10325,2026-09-27,Vikram Gupta,Laptop,Computers,1,53821.63,delhi,COD,Delivered
+ORD-10769,2026-08-07,Kabir Mishra,Mini Projector,Peripherals,2,14355.81,Mumbai,UPI,Delivered
+ORD-10608,2025-10-06,Aadhya Menon,HD Webcam,Peripherals,5,2495.91,Kolkata,Net Banking,Delivered
+ORD-11099,2026-05-23,Aadhya Malhotra,Fitness Smartwatch,Mobile Devices,5,4842,Pune,,Delivered
+ORD-10044,2026-09-11,Krishna Verma,Laptop,Computers,1,54358.54,Chennai,Net Banking,Delivered
+ORD-11027,2025-05-05,Shruti Iyer,All-in-One Printer,Peripherals,3,11556.57,Mumbai,UPI,Pending
+ORD-10223,2025-12-05,Rahul Kapoor,Ergonomic Mouse,Accessories,1,1821.31,Kolkata,Credit Card,Delivered
+ORD-10180,2025-03-22,Aarav Singh,27-inch Monitor,Peripherals,3,16626.47,Chennai,Cash,Delivered
+ORD-10100,2026-08-04,Rahul Patel,Laptop,Computers,2,53347.65,Mumbai,Debit Card,Cancelled
+ORD-10758,2026-04-22,Ishaan Padhi,Mechanical Keyboard,Accessories,3,4215.88,Delhi,UPI,Delivered
+ORD-10522,2025-11-08,Reyansh Kulkarni,Wireless Headphones,Audio,1,3603.85,Chennai,Debit Card,Delivered
+ORD-10762,27/11/2025,Myra Bose,Mini Projector,Peripherals,4,15014.75,Bengaluru,Debit Card,Delivered
+ORD-10023,10-28-2026,Kiara Sen,Laptop,Computers,4,54941.68,Delhi,COD,Delivered
+ORD-10357,2025-03-12,Arjun Mohanty,Ergonomic Mouse,Accessories,2,1989.36,Bengaluru,Debit Card,Delivered
+ORD-10734,2026-03-15,Aditya Gupta,All-in-One Printer,Peripherals,1,12249.96,Mumbai,UPI,Delivered
+ORD-11037,2026-02-22,Swati Joshi,Wireless Headphones,Audio,2,3479.7,Bhubaneswar,UPI,Delivered
+ORD-11158,2025-07-04,Ishaan Kulkarni,USB-C Fast Charger,Accessories,1,1335.82,Delhi,Cash,Returned
+ORD-10612,2025-03-24,Diya Verma,Android Tablet,Mobile Devices,2,18927.24,Bhubaneswar,UPI,Cancelled
+ORD-11063,2026-03-01,Swati Reddy,Fitness Smartwatch,Mobile Devices,5,4987.54,Bhubaneswar,Credit Card,Pending
+ORD-10341,2025-11-04,Diya Bose,External SSD 1TB,Accessories,1,7148.28,Mumbai,Credit Card,Delivered
+ORD-10432,2025-06-16,Navya Bose,27-inch Monitor,Peripherals,2,17031.48,Mumbai,upi,Delivered
+ORD-10852,2026-10-16,Shaurya Patel,Mini Projector,Peripherals,1,14756.52,,,Delivered
+ORD-10218,2026-10-09,Atharv Bhat,Wi-Fi 6 Router,Accessories,1,3958.8,Pune,COD,Delivered
+ORD-10204,2026-04-08,Sneha Reddy,27-inch Monitor,Peripherals,4,16072.47,Mumbai,UPI,Delivered
+ORD-10990,2025-12-04,Siddharth Agarwal,27-inch Monitor,Peripherals,2,15942.3,Mumbai,UPI,Pending
+ORD-11008,10/07/2026,Vivaan Sen,USB-C Fast Charger,Accessories,2,1325.07,Chennai,UPI,Delivered
+ORD-10094,2025-02-02,Siddharth Padhi,HD Webcam,Peripherals,8,2400.27,,Net Banking,Cancelled
+ORD-11133,2025-08-29,Myra Sen,USB-C Fast Charger,Accessories,1,1301.75,Hyderabad,Cash,Delivered
+ORD-10069,2026-04-10,Diya Nair,All-in-One Printer,Peripherals,1,12179.63,Pune,Credit Card,Delivered
+ORD-10979,2026-03-23,Rahul Mohanty,Mechanical Keyboard,Accessories,1,4247.87,Bengaluru,UPI,Delivered
+ORD-10285,2025-01-03,Anika Bhat,HD Webcam,Peripherals,1,2524.13,Chennai,COD,Delivered
+ORD-10697,2026-09-29,Amit Choudhury,Mechanical Keyboard,Accessories,2,4264.52,Mumbai,UPI,Delivered
+ORD-10086,2026-01-24,Pooja Rao,Wireless Headphones,Audio,2,3544.6,Bhubaneswar,Credit Card,Delivered
+ORD-10435,2025-01-26,Myra Iyer,Mini Projector,Peripherals,1,14421.06,Chennai,Cash,Cancelled
+ORD-10870,2025-03-17,Swati Joshi,Wi-Fi 6 Router,Accessories,3,3970.39,Bengaluru,UPI,Delivered
+ORD-10154,2025-07-02,Ishaan Sen,Ergonomic Mouse,Accessories,2,1825.52,Bhubaneswar,UPI,Delivered
+ORD-10076,2025-10-01,Aadhya Nair,HD Webcam,Peripherals,0,2539.48,Hyderabad,Credit Card,Pending
+ORD-11162,2026-09-17,Krishna Reddy,External SSD 1TB,Accessories,5,7191.15,Pune,Credit Card,Returned
+ORD-10790,2025-09-05,Manish Malhotra,Android Tablet,Mobile Devices,3,19689.06,Delhi,UPI,Delivered
+ORD-10581,2026-04-21,Pari Kapoor,Laptop,Computers,8,57741.96,Mumbai,Net Banking,cancelled
+ORD-10447,2025-07-24,Vikram Rao,Smartphone,Mobile Devices,2,25682.93,Delhi,Credit Card,Delivered
+ORD-10704,2025-08-12,Arjun Verma,All-in-One Printer,Peripherals,2,12002.99,Delhi,Debit Card,Delivered
+ORD-10189,2026-07-17,Ananya Rao,HD Webcam,Peripherals,1,2436.17,,UPI,Delivered
+ORD-10272,2026-07-08,Anika Nair,Fitness Smartwatch,Mobile Devices,1,4998.41,Bengaluru,UPI,Shipped
+ORD-10237,2026-02-21,Sai Bhat,Laptop,Computers,1,54851.24,Chennai,Credit Card,Delivered
+ORD-10488,2026-03-23,Vihaan Iyer,Wi-Fi 6 Router,Accessories,2,3961.67,delhi,UPI,Delivered
+ORD-10324,2025-02-10,,Laptop,Computers,2,56876.61,Bengaluru,UPI,Delivered
+ORD-10560,2026-08-13,Vivaan Bhat,Ergonomic Mouse,Accessories,3,1862.06,Bhubaneswar,UPI,Cancelled
+ORD-10118,02-13-2026,Reyansh Mishra,External SSD 1TB,Accessories,2,7507.78,Bhubaneswar,Credit Card,DELIVERED
+ORD-10638,02-04-2026,Karan Gupta,All-in-One Printer,Peripherals,1,11977.53,Kolkata,Credit Card,Returned
+ORD-11123,2025-12-03,Rahul Gupta,All-in-One Printer,Peripherals,1,12392.87,Chennai,UPI,Returned
+ORD-10802,08-15-2025,Meera Choudhury,Mini Projector,Peripherals,1,14110.92,Bengaluru,Credit Card,Delivered
+ORD-10751,2025-06-30,Atharv Malhotra,Laptop,Computers,10,56401.32,Bengaluru,UPI,Pending
+ORD-10513,2026-11-12,Sai Joshi,USB-C Fast Charger,Accessories,10,1278.72,Pune,UPI,Delivered
+ORD-10634,04-May-2026,Reyansh Mishra,External SSD 1TB,Accessories,1,7511.28,Hyderabad,UPI,Delivered
+ORD-11091,2025-02-14,Pooja Verma,Mechanical Keyboard,Accessories,2,4357.85,Chennai,UPI,Delivered
+ORD-11118,2025-12-13,Deepak Mishra,Mechanical Keyboard,Accessories,2,4114.74,Kolkata,,Delivered
+ORD-10933,2025-08-19,Rahul Mishra,HD Webcam,Peripherals,1,2431.17,DELHI,UPI,Delivered
+ORD-10127,2025-06-06,Nikhil Verma,External SSD 1TB,Accessories,1,7255.06,Hyderabad,Debit Card,Delivered
+ORD-10791,2025-13-45,Navya Padhi,Mechanical Keyboard,Accessories,2,4490.61,DELHI,Credit Card,Delivered
+ORD-10830,2026-05-11,Aarav Sharma,USB-C Fast Charger,Accessories,1,1243.45,Bhubaneswar,Debit Card,Delivered
+ORD-10117,2026-08-21,Pooja Sen,Mini Projector,Peripherals,1,13905.62,Delhi,Cash,Delivered
+ORD-10474,2025-04-22,Shruti Sen,USB-C Fast Charger,Accessories,2,1317.37,kolkata,UPI,Delivered
+ORD-10741,2025-01-13,Karan Padhi,HD Webcam,Peripherals,1,2452.99,,Net Banking,Cancelled
+ORD-11055,2025-05-29,Swati Sharma,Wi-Fi 6 Router,Accessories,4,3704.09,Bengaluru,Debit Card,Shipped
+ORD-10058,2025-07-16,Rahul Gupta,Mini Projector,Peripherals,3,14048.22,Bhubaneswar,Debit Card,Delivered
+ORD-10604,2026-03-27,Rahul Malhotra,Smartphone,Mobile Devices,2,25588.78,Pune,Cash,Delivered
+ORD-10787,2026-06-14,Diya Menon,Bluetooth Speaker,Audio,2,2830.9,Kolkata,Cash,Pending
+ORD-10831,2025-10-11,Siddharth Sen,External SSD 1TB,Accessories,3,7344.71,Bhubaneswar,Credit Card,Delivered
+ORD-10120,2025-08-13,Saanvi Mohanty,USB-C Fast Charger,Accessories,4,1247.21,Bengaluru,Credit Card,Pending
+ORD-10657,2026-07-01,Rahul Das,Ergonomic Mouse,Accessories,3,1962.31,Chennai,UPI,Delivered
+ORD-10987,2025-11-25,Ishaan Mohanty,Smartphone,Mobile Devices,2,25178.09,Chennai,UPI,Shipped
+ORD-11007,2026-11-05,Sneha Joshi,Wi-Fi 6 Router,Accessories,4,4070.73,Mumbai,Credit Card,Shipped
+ORD-10106,2026-10-21,Pari Joshi,Laptop,Computers,1,52465.78,Bengaluru,UPI,DELIVERED
+ORD-10636,27-Dec-2025,Manish Rao,Ergonomic Mouse,Accessories,1,1968.83,Bhubaneswar,UPI,Delivered
+ORD-10370,2025-11-03,Aditya Singh,Laptop,Computers,4,55255.38,Kolkata,DEBIT CARD,Returned
+ORD-10269,2025-04-11,Kavita Bose,Ergonomic Mouse,Accessories,4,1929.09,Hyderabad,UPI,Delivered
+ORD-10656,2026-09-30,Priya Kumar,Laptop,Computers,3,53135.89,CHENNAI,,delivered
+ORD-10820,2025-09-15,Pooja Nair,All-in-One Printer,Peripherals,5,11816.73,Kolkata,Debit Card,Delivered
+ORD-10823,2025-07-17,Kabir Rao,HD Webcam,Peripherals,3,2525.58,Bhubaneswar,UPI,Delivered
+ORD-10924,2025-08-28,Riya Das,USB-C Fast Charger,,3,1298.84,Hyderabad,UPI,Pending
+ORD-10047,2026-04-16,Reyansh Kumar,Ergonomic Mouse,Accessories,2,1960.5,Chennai,Net Banking,Delivered
+ORD-10350,2025-03-17,Karan Rao,Mini Projector,Peripherals,5,14912.25,Chennai,Cash,returned
+ORD-10774,2026-05-22,Aadhya Joshi,27-inch Monitor,Peripherals,5,15940.22,Pune,UPI,Delivered
+ORD-10196,2026-07-07,Swati Kulkarni,Mini Projector,Peripherals,10,13854.12,Bengaluru,Debit Card,Delivered
+ORD-10103,2026-11-03,Arjun Nair,Wi-Fi 6 Router,Accessories,1,3782.68,Mumbai,Net Banking,cancelled
+ORD-10005,2025-09-08,Deepak Padhi,Wireless Headphones,Audio,1,-4540.59,chennai,Debit Card,Cancelled
+ORD-10620,2026-03-01,Pooja Malhotra,Mechanical Keyboard,Accessories,1,4386.59,Chennai,Cash,Shipped
+ORD-10572,2025-06-30,Vivaan Gupta,Wireless Headphones,Audio,4,3330.57,Kolkata,UPI,Pending
+ORD-10053,2025-10-28,Ishaan Kulkarni,Mechanical Keyboard,Accessories,1,4465.79,Delhi,Cash,Delivered
+ORD-10264,2026-04-19,Anika Patel,Wireless Headphones,Audio,1,3648.28,Delhi,CREDIT CARD,Delivered
+ORD-11139,2025-04-11,Meera Kumar,Android Tablet,Mobile Devices,3,19750.86,Kolkata,COD,Delivered
+ORD-10444,2025-02-09,Krishna Bhat,Bluetooth Speaker,Audio,1,2661.1,Chennai,Credit Card,Returned
+ORD-11041,2026-04-18,Atharv Menon,Mini Projector,Peripherals,1,14641.5,Bhubaneswar,COD,Delivered
+ORD-10783,2026-09-03,Ayaan Sen,HD Webcam,Peripherals,2,2394.05,Mumbai,UPI,Delivered
+ORD-10838,2025-10-31,Diya Singh,Fitness Smartwatch,Mobile Devices,0,5096.08,Delhi,UPI,Delivered
+ORD-10927,2026-08-27,Shruti Singh,Wi-Fi 6 Router,Accessories,3,3849.21,Kolkata,Credit Card,Shipped
+ORD-10692,2025-02-11,Meera Agarwal,Fitness Smartwatch,Mobile Devices,1,4941.74,kolkata,UPI,Delivered
+ORD-10305,2026-08-22,Vikram Mohanty,Mechanical Keyboard,Accessories,2,4356,Bhubaneswar,Credit Card,Cancelled
+ORD-10342,2026-04-14,Ishaan Padhi,Wi-Fi 6 Router,Accessories,3,4021.44,Mumbai,Net Banking,Delivered
+ORD-10949,02-17-2026,Nikhil Sharma,Fitness Smartwatch,Mobile Devices,2,5141.64,Delhi,Net Banking,Pending
+ORD-10314,2025-03-12,Vivaan Kulkarni,USB-C Fast Charger,Accessories,2,1299.51,Bengaluru,Credit Card,pending
+ORD-10150,2026-04-10,Navya Sharma,Mechanical Keyboard,Accessories,1,4449.75,Bhubaneswar,Credit Card,Delivered
+ORD-10125,2025-02-18,Reyansh Sen,27-inch Monitor,Peripherals,3,16441.06,Delhi,UPI,Delivered
+ORD-11108,2026-06-23,Sai Sen,Bluetooth Speaker,Audio,1,2746.26,Kolkata,UPI,Delivered
+ORD-10575,2025-02-21,Kabir Kulkarni,USB-C Fast Charger,Accessories,1,1309.64,chennai,Credit Card,shipped
+ORD-10698,2025-06-06,Vihaan Menon,HD Webcam,Peripherals,2,2411.43,Bengaluru,Credit Card,Delivered
+ORD-10665,2026-10-21,Myra Iyer,Wireless Headphones,Audio,2,3343.61,Delhi,UPI,Delivered
+ORD-10051,2025-03-22,Manish Kulkarni,Wi-Fi 6 Router,Accessories,1,3936.57,Pune,UPI,Delivered
+ORD-10942,2026-09-02,Deepak Choudhury,Android Tablet,Mobile Devices,2,,Mumbai,UPI,Shipped
+ORD-10727,2025-11-05,Ishaan Das,Mechanical Keyboard,Accessories,3,4289.17,Hyderabad,,Delivered
+ORD-10800,2025-04-06,Ishaan Sharma,External SSD 1TB,Accessories,2,7573.63,Kolkata,,Cancelled
+ORD-10834,2026-09-04,Karan Bose,Smartphone,Mobile Devices,2,26140.73,Hyderabad,Debit Card,Delivered
+ORD-10354,2025-09-29,Priya Mohanty,Wi-Fi 6 Router,Accessories,1,4065.29,Delhi,UPI,Delivered
+ORD-11200,2025-10-30,Myra Patel,HD Webcam,Peripherals,2,2439.86,Pune,UPI,Pending
+ORD-10143,2025-10-01,Sneha Menon,Fitness Smartwatch,Mobile Devices,4,4795.52,Hyderabad,COD,Delivered
+ORD-10471,2026-08-18,Shaurya Choudhury,Bluetooth Speaker,Audio,3,2663.78,Kolkata,Credit Card,Delivered
+ORD-11012,2025-07-12,Aarav Bose,All-in-One Printer,Peripherals,3,11475.59,Bhubaneswar,Credit Card,Delivered
+ORD-10654,2026-04-24,Pari Kumar,Laptop,Computers,1,54882.48,Hyderabad,UPI,Pending
+ORD-10400,26/09/2025,Vihaan Patel,Wireless Headphones,Audio,1,,Hyderabad,Credit Card,Delivered
+ORD-11089,2025-08-28,Karan Kapoor,Wi-Fi 6 Router,Accessories,3,3775.17,Chennai,Cash,Pending
+ORD-11001,2025-09-16,Atharv Menon,Ergonomic Mouse,Accessories,4,1987.4,Bengaluru,Credit Card,Delivered
+ORD-10321,2025/09/10,Anika Nair,Mini Projector,Peripherals,1,14742.38,Pune,upi,Delivered
+ORD-10020,2025-01-28,Siddharth Rao,USB-C Fast Charger,Accessories,1,1332.93,Delhi,Credit Card,Pending
+ORD-10685,2026-07-07,Vihaan Menon,Laptop,Computers,1,55877.05,,Debit Card,Returned
+ORD-10036,2025-08-09,Ananya Agarwal,HD Webcam,Peripherals,2,2582.27,Pune,UPI,Pending
+ORD-10825,2025-05-03,Vihaan Bhat,Wi-Fi 6 Router,Accessories,1,4066.55,Kolkata,UPI,Delivered
+ORD-10903,2025-09-28,Nikhil Menon,External SSD 1TB,Accessories,3,7482.74,Bengaluru,UPI,Delivered
+ORD-10506,2025-12-01,Shaurya Mishra,Ergonomic Mouse,Accessories,2,1805.01,Pune,Credit Card,Delivered
+ORD-10828,2025-07-16,Aarav Menon,Ergonomic Mouse,Accessories,1,1881.36,Bengaluru,Debit Card,Delivered
+ORD-11117,2025-09-29,Krishna Choudhury,Android Tablet,Mobile Devices,2,20036.5,Bhubaneswar,Credit Card,Delivered
+ORD-10408,19-Mar-2025,Riya Mohanty,HD Webcam,Peripherals,3,2427.37,Pune,Credit Card,Delivered
+ORD-10921,2025-10-17,Sneha Das,27-inch Monitor,Peripherals,2,16452.72,Bengaluru,Debit Card,Shipped
+ORD-10818,2025-10-05,Aditya Patel,Smartphone,Mobile Devices,2,25823.38,Kolkata,UPI,Delivered
+ORD-10867,2025-03-08,Neha Patel,Smartphone,Mobile Devices,1,999999.99,Chennai,UPI,Pending
+ORD-10538,2025-03-28,Riya Nair,Bluetooth Speaker,Audio,1,2832.45,Pune,debit card,Delivered
+ORD-10759,2026-03-23,Priya Iyer,Bluetooth Speaker,Audio,4,2755.44,delhi,Net Banking,Pending
+ORD-11114,2025-06-08,Aadhya Mishra,USB-C Fast Charger,Accessories,3,1343.63,Kolkata,UPI,Delivered
+ORD-10977,2025-07-05,Meera Bose,USB-C Fast Charger,Accessories,1,1329.72,Kolkata,Net Banking,Delivered
+ORD-10039,2025-04-05,Shruti Kumar,Smartphone,Mobile Devices,1,25315.7,Mumbai,UPI,Pending
+ORD-10176,2025-09-03,Siddharth Kapoor,External SSD 1TB,Accessories,2,7359.7,Bhubaneswar,UPI,Shipped
+ORD-10246,2026-04-24,Vihaan Gupta,External SSD 1TB,Accessories,10,7343.01,Bhubaneswar,UPI,Delivered
+ORD-10811,2026-06-28,Deepak Gupta,Wireless Headphones,Audio,2,3462.31,Mumbai,UPI,Delivered
+ORD-10024,2026-07-13,Anika Reddy,27-inch Monitor,Peripherals,1,16934.89,Kolkata,Credit Card,Delivered
+ORD-11064,2025-12-15,Aadhya Menon,Wi-Fi 6 Router,Accessories,1,3707.61,Mumbai,Debit Card,Delivered
+ORD-11038,2025-04-06,Sneha Iyer,HD Webcam,Peripherals,2,2616.34,Pune,Net Banking,Delivered
+ORD-10785,2026-07-24,Kavita Bose,External SSD 1TB,Accessories,10,7412.26,Pune,Cash,Pending
+ORD-10728,2026-09-07,Rohan Sen,Smartphone,Mobile Devices,1,24330.31,Chennai,UPI,Shipped
+ORD-10490,2026-06-17,Vikram Gupta,External SSD 1TB,Accessories,2,7524.1,Chennai,Debit Card,Delivered
+ORD-10155,2026-06-04,Vivaan Patel,Smartphone,Mobile Devices,1,25489.41,BENGALURU,UPI,Delivered
+ORD-10639,2026-03-06,Aadhya Singh,Smartphone,Mobile Devices,2,25259.52,Pune,UPI,Delivered
+ORD-10663,2025-01-28,Diya Verma,External SSD 1TB,Accessories,4,7153.44,bhubaneswar,Debit Card,Returned
+ORD-10854,2025-04-16,Anika Choudhury,Smartphone,Mobile Devices,2,24538.35,Pune,Credit Card,Returned
+ORD-10288,2026-04-11,Shaurya Iyer,USB-C Fast Charger,Accessories,1,1284.02,Chennai,UPI,Shipped
+ORD-10626,2025-03-05,Manish Sen,All-in-One Printer,Peripherals,,11607.65,Chennai,UPI,Cancelled
+ORD-11174,2025-09-19,Siddharth Bhat,Mechanical Keyboard,Accessories,1,4184.08,Bhubaneswar,UPI,Delivered
+ORD-10686,2025-02-23,Karan Singh,Smartphone,Mobile Devices,3,24410.33,CHENNAI,UPI,Delivered
+ORD-11061,2025-03-13,Deepak Menon,Mechanical Keyboard,Accessories,3,4480.46,Pune,UPI,Cancelled
+ORD-11112,2026-02-24,Kabir Kulkarni,HD Webcam,Peripherals,2,2571.83,Delhi,Debit Card,Delivered
+ORD-10570,12-Mar-2026,Swati Bose,Mechanical Keyboard,Accessories,1,4116.92,Chennai,UPI,Delivered
+ORD-11191,2026-01-29,Kabir Verma,Bluetooth Speaker,Audio,1,2756.36,hyderabad,UPI,Delivered
+ORD-10735,2026-11-09,Kavita Kapoor,Android Tablet,Mobile Devices,1,20063.34,Hyderabad,Debit Card,Delivered
+ORD-10793,2026-07-23,Karan Agarwal,All-in-One Printer,Peripherals,1,12167.34,Mumbai,UPI,Cancelled
+ORD-10018,2026-06-02,Rohan Nair,USB-C Fast Charger,Accessories,1,1234.66,Delhi,cash,Delivered
+ORD-10128,2026-10-05,Meera Menon,USB-C Fast Charger,Accessories,4,1239.17,Mumbai,UPI,Delivered
+ORD-10323,2026-09-01,Kiara Agarwal,Smartphone,Mobile Devices,3,25618.65,Pune,UPI,Delivered
+ORD-10256,2025-07-16,Pooja Mishra,27-inch Monitor,Peripherals,1,15984.45,,UPI,Returned
+ORD-11028,2025-01-30,Myra Bhat,Fitness Smartwatch,Mobile Devices,5,5168.23,Delhi,UPI,Shipped
+ORD-10928,2026-11-09,Amit Reddy,Ergonomic Mouse,Accessories,4,1966.29,Mumbai,Credit Card,Delivered
+ORD-10678,2026-01-24,Manish Kapoor,All-in-One Printer,Peripherals,3,12439.73,Pune,Debit Card,Pending
+ORD-10191,2025-09-29,Navya Patel,USB-C Fast Charger,Accessories,2,1321.9,Chennai,Debit Card,Pending
+ORD-10116,2026-03-15,Amit Joshi,Fitness Smartwatch,Mobile Devices,1,4823.61,Hyderabad,UPI,Pending
+ORD-10381,2026-09-12,,Android Tablet,Mobile Devices,1,0,Bhubaneswar,Debit Card,Delivered
+ORD-11194,2025-08-31,Karan Kulkarni,Android Tablet,Mobile Devices,1,20145.1,Bhubaneswar,Cash,Cancelled
+ORD-10607,2025-08-29,Rohan Menon,HD Webcam,Peripherals,1,2428.73,Chennai,UPI,Delivered
+ORD-10181,2025-03-29,Myra Singh,Wireless Headphones,Audio,1,3521.75,Bengaluru,Cash,Delivered
+ORD-10302,2025-11-18,Shaurya Singh,Fitness Smartwatch,Mobile Devices,0,5179.32,Pune,Cash,Delivered
+ORD-10497,2025-12-05,Karan Menon,Smartphone,Mobile Devices,5,0,Mumbai,Debit Card,Delivered
+ORD-10349,2025-04-13,Siddharth Menon,Android Tablet,Mobile Devices,1,18987.34,Bengaluru,UPI,Delivered
+ORD-11080,2026-07-20,Shruti Nair,Mechanical Keyboard,Accessories,2,4412.73,Bhubaneswar,Net Banking,Shipped
+ORD-10037,2025-12-11,Vivaan Bhat,USB-C Fast Charger,Accessories,1,1258.81,Bhubaneswar,UPI,Pending
+ORD-10745,2026-03-20,Pari Kumar,Ergonomic Mouse,Accessories,8,1852.21,Chennai,Credit Card,Cancelled
+ORD-11128,2026-05-15,Aadhya Patel,Bluetooth Speaker,Audio,0,2783.03,Hyderabad,Debit Card,Delivered
+ORD-11035,2025-01-15,Priya Kulkarni,Android Tablet,Mobile Devices,1,19578.14,MUMBAI,Net Banking,Delivered
+ORD-10518,2025-11-05,Kiara Agarwal,Wi-Fi 6 Router,Accessories,4,3790.14,Delhi,UPI,Delivered
+ORD-10373,2025-05-18,Neha Menon,All-in-One Printer,Peripherals,2,12556.1,Mumbai,COD,Delivered
+ORD-10046,2025-02-14,Deepak Reddy,Android Tablet,Mobile Devices,5,18849.72,Chennai,UPI,Delivered
+ORD-10477,12-20-2025,Vivaan Patel,External SSD 1TB,Accessories,1,7563.2,Bengaluru,UPI,Delivered
+ORD-10158,2025-11-02,Amit Mishra,Laptop,Computers,1,53125.71,Bengaluru,UPI,Delivered
+ORD-11092,2025-11-22,Aadhya Malhotra,HD Webcam,Peripherals,1,2528.42,Delhi,Debit Card,Delivered
+ORD-10172,2025-01-20,Ayaan Mohanty,Mini Projector,Peripherals,3,13938.76,Bengaluru,CREDIT CARD,Delivered
+ORD-10017,2025-08-27,Pooja Iyer,Mechanical Keyboard,Accessories,2,4356.82,Bengaluru,Credit Card,Delivered
+ORD-10512,2026-03-07,Deepak Sharma,Ergonomic Mouse,Accessories,3,1975.63,Chennai,UPI,Pending
+ORD-10049,2025-05-08,Priya Gupta,Fitness Smartwatch,Mobile Devices,3,4894.43,Kolkata,Net Banking,Returned
+ORD-10192,2026-06-25,Neha Sen,External SSD 1TB,Accessories,1,7412.67,Pune,UPI,Delivered
+ORD-10547,2025-11-14,Karan Nair,Mini Projector,Peripherals,5,14233.68,Delhi,Credit Card,Delivered
+ORD-10516,2026-09-23,Meera Mohanty,Mini Projector,Peripherals,2,14518.2,Chennai,UPI,Delivered
+ORD-10659,2026-02-08,Meera Sen,Smartphone,Mobile Devices,10,23856.91,Kolkata,UPI,Delivered
+ORD-11025,2026-03-25,Ayaan Mohanty,Mechanical Keyboard,Accessories,1,4206.22,Pune,Debit Card,Delivered
+ORD-10829,2025-08-10,Nikhil Kulkarni,External SSD 1TB,Accessories,1,7203.89,Delhi,,Pending
+ORD-11048,2025-10-07,Krishna Singh,USB-C Fast Charger,Accessories,3,1279.15,Mumbai,UPI,Shipped
+ORD-10481,2026-06-08,Pooja Bhat,USB-C Fast Charger,Accessories,2,1247.84,Bhubaneswar,UPI,DELIVERED
+ORD-10960,2026-09-11,Kavita Agarwal,Fitness Smartwatch,Mobile Devices,5,4916.34,Mumbai,UPI,Delivered
+ORD-11176,2026-04-22,Neha Padhi,Mini Projector,Peripherals,2,14918.41,Pune,Net Banking,Delivered
+ORD-10284,24/01/2026,Siddharth Verma,Mini Projector,Peripherals,-1,14336.74,Bhubaneswar,UPI,Delivered
+ORD-11074,02/06/2025,Ayaan Kumar,Ergonomic Mouse,Accessories,4,1944.03,Chennai,Net Banking,DELIVERED
+ORD-10798,2026-04-04,Aditya Choudhury,Fitness Smartwatch,Mobile Devices,1,4892.02,Delhi,UPI,Returned
+ORD-10391,2025-04-05,Reyansh Patel,Android Tablet,Mobile Devices,2,18623.21,Bengaluru,UPI,Delivered
+ORD-10226,2025-09-01,Pari Nair,Smartphone,Mobile Devices,2,24510.51,Pune,UPI,Returned
+ORD-10027,2026-04-05,Neha Menon,All-in-One Printer,Peripherals,2,12159.17,mumbai,Credit Card,Delivered
+ORD-10283,2025-06-18,Manish Sen,Wireless Headphones,Audio,1,3368.97,Mumbai,UPI,Pending
+ORD-11197,2026-01-03,Manish Menon,Fitness Smartwatch,Mobile Devices,2,4783.48,Mumbai,Debit Card,Delivered
+ORD-10438,2026-02-26,Ayaan Singh,Laptop,Computers,1,53307.85,Hyderabad,COD,Delivered
+ORD-10241,2026-11-06,,27-inch Monitor,Peripherals,-5,16927.88,Kolkata,UPI,Cancelled
+ORD-10365,2026-09-19,Vikram Malhotra,All-in-One Printer,Peripherals,2,12394.95,Kolkata,UPI,Delivered
+ORD-10230,2026-07-07,Meera Verma,Wireless Headphones,Audio,1,3656.58,Pune,,Delivered
+ORD-10038,2025-04-15,Nikhil Mishra,Wireless Headphones,Audio,5,3560.84,Hyderabad,Net Banking,Delivered
+ORD-10670,2025-02-21,Kiara Mohanty,Smartphone,Mobile Devices,1,25158.01,Chennai,Credit Card,Delivered
+ORD-10750,2026-03-22,Nikhil Choudhury,Android Tablet,Mobile Devices,1,19851.16,Mumbai,Net Banking,Returned
+ORD-10571,2025-08-13,Ayaan Singh,Wireless Headphones,Audio,2,3350.43,Kolkata,Credit Card,Shipped
+ORD-10375,2025-04-29,Aditya Malhotra,Ergonomic Mouse,Accessories,3,1837.74,Delhi,UPI,Returned
+ORD-10470,2025-07-02,Karan Malhotra,27-inch Monitor,Peripherals,2,16389.49,Bhubaneswar,Credit Card,Delivered
+ORD-10883,2026-09-13,Deepak Kumar,Laptop,Computers,1,55965.95,Kolkata,Cash,Delivered
+ORD-11069,2025-11-02,Reyansh Sen,Laptop,Computers,1,54304.05,Mumbai,UPI,Cancelled
+ORD-10359,2026-01-14,Reyansh Choudhury,Laptop,Computers,3,55285.68,Hyderabad,Debit Card,Delivered
+ORD-10688,2025-08-18,Ishaan Iyer,27-inch Monitor,Peripherals,1,16240.41,Hyderabad,Credit Card,Delivered
+ORD-10033,12-15-2025,Saanvi Choudhury,Mechanical Keyboard,Accessories,3,4244.45,Kolkata,UPI,delivered
+ORD-10640,2026-07-06,Ayaan Mishra,Wi-Fi 6 Router,Accessories,1,3899.72,Mumbai,Credit Card,Pending
+ORD-10677,2025-12-12,Nikhil Agarwal,Laptop,Computers,3,57709.22,kolkata,Cash,Delivered
+ORD-10195,2025-08-05,Arjun Mishra,Laptop,Computers,2,57681.81,Delhi,UPI,Delivered
+ORD-11152,2026-03-18,Ishaan Patel,Mechanical Keyboard,Accessories,1,4156,Mumbai,COD,Returned
+ORD-11160,2025-06-29,Rahul Singh,Fitness Smartwatch,Mobile Devices,2,5047.1,Pune,UPI,Delivered
+ORD-10896,2026-09-28,Riya Reddy,External SSD 1TB,Accessories,3,7862.25,Bengaluru,UPI,Delivered
+ORD-10504,2025-11-13,Priya Bhat,Android Tablet,Mobile Devices,1,19606.38,Chennai,UPI,Delivered
+ORD-10916,2026-04-27,Priya Iyer,Wi-Fi 6 Router,Accessories,3,3830.94,MUMBAI,Net Banking,Delivered
+ORD-10343,20/11/2025,Sneha Sharma,Smartphone,Mobile Devices,1,24005.24,Bengaluru,Cash,Delivered
+ORD-11134,2026-10-09,Ananya Kulkarni,27-inch Monitor,Peripherals,1,17295.49,Pune,UPI,Delivered
+ORD-10801,2025-10-29,Saanvi Menon,Fitness Smartwatch,Mobile Devices,4,,Bhubaneswar,Net Banking,Pending
+ORD-10161,2026-09-16,Pari Choudhury,Mechanical Keyboard,Accessories,2,4428.94,delhi,UPI,Shipped
+ORD-10957,2025-02-10,Ishaan Bose,Wireless Headphones,Audio,5,3490.79,Delhi,Debit Card,delivered
+ORD-10822,2025-05-04,Ishaan Sharma,Wi-Fi 6 Router,Accessories,2,3811.86,Hyderabad,Credit Card,Delivered
+ORD-11062,2025-10-10,Karan Reddy,HD Webcam,Peripherals,2,2610.69,Kolkata,UPI,Delivered
+ORD-10878,2025-03-29,Anika Bhat,HD Webcam,Peripherals,10,2436.45,Delhi,Cash,Pending
+ORD-10914,2026-04-07,Swati Rao,Wi-Fi 6 Router,Accessories,1,3786.22,Mumbai,Debit Card,Delivered
+ORD-10153,2025-13-45,Neha Patel,Mechanical Keyboard,Accessories,1,4426.64,Bengaluru,cash,Delivered
+ORD-11143,2025-06-20,Anika Reddy,Fitness Smartwatch,Mobile Devices,3,4875.68,Hyderabad,Credit Card,Cancelled
+ORD-10510,2025-05-11,Karan Gupta,Mini Projector,Peripherals,1,14216.8,Mumbai,Cash,Delivered
+ORD-11049,2026-03-02,Priya Menon,USB-C Fast Charger,Accessories,1,1304.15,Kolkata,UPI,Delivered
+ORD-10104,2026-05-27,Aadhya Bhat,Laptop,Computers,1,56117.88,Mumbai,Debit Card,returned
+ORD-10587,2026-09-20,Saanvi Bhat,Bluetooth Speaker,Audio,5,2864.28,Pune,Credit Card,Delivered
+ORD-11106,2026-03-27,Deepak Mishra,Mini Projector,Peripherals,2,14490.69,Delhi,Credit Card,Delivered
+ORD-10054,06-Oct-2026,Reyansh Agarwal,Wireless Headphones,Audio,1,3672.37,Mumbai,Net Banking,Pending
+ORD-10152,2025-09-27,Swati Kapoor,Wi-Fi 6 Router,Accessories,2,3957.04,Bengaluru,UPI,Pending
+ORD-10404,2026-03-14,Ishaan Bhat,External SSD 1TB,Accessories,2,7435.96,Delhi,UPI,Cancelled
+ORD-10208,2025-03-07,Neha Padhi,Android Tablet,Mobile Devices,5,19778.45,Hyderabad,,Delivered
+ORD-11182,2025-12-20,Siddharth Sharma,Mechanical Keyboard,Accessories,1,4238.03,Chennai,Debit Card,Pending
+ORD-10009,2026-07-13,Saanvi Kapoor,Bluetooth Speaker,Audio,1,2912.81,Bhubaneswar,UPI,Delivered
+ORD-11015,30/09/2026,Arjun Choudhury,Wi-Fi 6 Router,Accessories,8,3714.33,Bhubaneswar,UPI,Pending
+ORD-10453,2025-01-25,Siddharth Mohanty,Wi-Fi 6 Router,Accessories,2,4084.68,Mumbai,Debit Card,Pending
+ORD-10254,2025-04-22,Riya Mohanty,Android Tablet,Mobile Devices,5,18732.61,Bhubaneswar,NET BANKING,Returned
+ORD-10897,2025-03-03,Sai Sharma,Ergonomic Mouse,Accessories,2,1978,Delhi,UPI,Delivered
+ORD-11094,01-26-2026,Krishna Kumar,External SSD 1TB,Accessories,1,7591.05,Hyderabad,UPI,Delivered
+ORD-10881,2026-07-26,Vivaan Malhotra,Bluetooth Speaker,Audio,2,2688.91,Bhubaneswar,upi,Delivered
+ORD-11180,2025-03-17,Deepak Malhotra,Mechanical Keyboard,Accessories,,4167.01,Mumbai,UPI,Returned
+ORD-10624,2026-04-23,Vihaan Patel,Laptop,Computers,2,53697.26,Chennai,CREDIT CARD,Delivered
+ORD-10346,2026-04-15,Pooja Iyer,27-inch Monitor,Peripherals,3,17101.99,Pune,COD,Delivered
+ORD-11075,2026-04-03,Kabir Sen,Fitness Smartwatch,Mobile Devices,1,4943.87,Bengaluru,UPI,Delivered
+ORD-10263,2025-10-13,Kavita Nair,Smartphone,Mobile Devices,2,24785.18,CHENNAI,UPI,Pending
+ORD-10151,2025-01-04,Atharv Nair,Mini Projector,Peripherals,1,14934.85,Chennai,Net Banking,Delivered
+ORD-10473,2025-02-09,Shaurya Kapoor,Mini Projector,Peripherals,2,14550.51,Chennai,Debit Card,Delivered
+ORD-10641,2026-07-14,Shaurya Sen,Android Tablet,Mobile Devices,2,,Hyderabad,Credit Card,Pending
+ORD-11109,2026-04-13,Amit Malhotra,All-in-One Printer,Peripherals,1,12358.32,Chennai,Credit Card,Shipped
+ORD-11177,22-Oct-2025,Vihaan Kumar,External SSD 1TB,Accessories,2,7691.5,Delhi,COD,Delivered
+ORD-10551,2025-01-26,Myra Choudhury,Ergonomic Mouse,Accessories,2,1846.12,Kolkata,Net Banking,Delivered
+ORD-10929,2025-07-22,Krishna Padhi,Mechanical Keyboard,Accessories,1,4204.26,Hyderabad,DEBIT CARD,Shipped
+ORD-10489,2025-01-02,Rahul Kulkarni,Mini Projector,Peripherals,3,14462.28,Mumbai,Credit Card,Cancelled
+ORD-10244,2026-03-10,Kavita Agarwal,Wi-Fi 6 Router,Accessories,1,4027.62,Bengaluru,UPI,Delivered
+ORD-10147,2025-10-28,Aadhya Sharma,External SSD 1TB,Accessories,1,7845.69,delhi,Credit Card,Delivered
+ORD-10403,2026-07-19,Shaurya Sharma,HD Webcam,Peripherals,1,2500.28,Bengaluru,Cash,Cancelled
+ORD-10955,2025-03-24,Myra Kumar,Fitness Smartwatch,Mobile Devices,5,4779.06,Bhubaneswar,UPI,Delivered
+ORD-11172,2025-09-18,Vivaan Kapoor,USB-C Fast Charger,Accessories,3,1336.86,Hyderabad,Debit Card,Delivered
+ORD-10660,2026-08-30,Swati Sharma,Smartphone,Mobile Devices,3,25182.71,delhi,Debit Card,Cancelled
+ORD-10464,2026-02-14,Sai Das,Ergonomic Mouse,Accessories,1,1910.03,Kolkata,UPI,Pending
+ORD-10187,2026-11-07,Krishna Joshi,Fitness Smartwatch,Mobile Devices,3,4796.66,Bhubaneswar,UPI,Pending
+ORD-10609,2025-12-10,Aadhya Nair,USB-C Fast Charger,Accessories,3,1242.22,Hyderabad,Debit Card,Returned
+ORD-10144,2026-10-19,Shruti Bhat,Laptop,Computers,1,56731.27,Chennai,Credit Card,Delivered
+ORD-10752,2026-06-19,Sneha Menon,Mechanical Keyboard,Accessories,2,4261.7,Bhubaneswar,COD,Pending
+ORD-10982,2025-04-04,Karan Nair,Android Tablet,Mobile Devices,3,18806.49,Pune,UPI,DELIVERED
+ORD-10198,2025-11-16,Pooja Padhi,All-in-One Printer,Peripherals,1,11587.35,Bhubaneswar,UPI,delivered
+ORD-10884,03/09/2026,Navya Menon,Wireless Headphones,,3,3556.18,Bhubaneswar,UPI,Delivered
+ORD-10280,2025-08-07,Krishna Nair,Wi-Fi 6 Router,Accessories,8,3773.14,Chennai,Cash,Returned
+ORD-10294,2025-06-08,Rahul Kumar,Wi-Fi 6 Router,Accessories,4,4082.44,Delhi,UPI,Cancelled
+ORD-11135,2025-10-22,Sai Bose,HD Webcam,Peripherals,3,2492.21,Chennai,UPI,Delivered
+ORD-10401,2025-06-15,Neha Mohanty,All-in-One Printer,Peripherals,2,11619.67,Hyderabad,Debit Card,Cancelled
+ORD-10123,2026-05-21,Sai Patel,27-inch Monitor,Peripherals,5,17306.3,Kolkata,Credit Card,Returned
+ORD-10203,2026-06-14,Riya Patel,Smartphone,Mobile Devices,3,24978.12,Pune,Cash,Delivered
+ORD-10836,2025-04-13,Reyansh Reddy,Fitness Smartwatch,Mobile Devices,2,5155.54,Chennai,Credit Card,Delivered
+ORD-10247,2025-02-25,Reyansh Mishra,Mini Projector,Peripherals,1,14531.88,chennai,debit card,Pending
+ORD-11187,2025-09-14,Atharv Agarwal,Laptop,Computers,1,53869.95,Delhi,Credit Card,Pending
+ORD-11175,2025-01-10,Karan Singh,All-in-One Printer,Peripherals,1,12576.96,Pune,Debit Card,Delivered
+ORD-10385,2026-10-12,Siddharth Das,Bluetooth Speaker,Audio,2,2730.43,Hyderabad,Debit Card,Shipped
+ORD-10855,2025-01-13,Reyansh Rao,All-in-One Printer,Peripherals,4,12545.49,Delhi,UPI,Delivered
+ORD-10220,2025-08-23,Arjun Iyer,All-in-One Printer,Peripherals,1,11893.82,Pune,UPI,DELIVERED
+ORD-10642,2026-09-10,Amit Malhotra,Mini Projector,Peripherals,1,14015.13,Kolkata,UPI,Returned
+ORD-10002,2025-04-25,Neha Das,External SSD 1TB,Accessories,1,7347.79,Hyderabad,UPI,Shipped
+ORD-10113,06-Jul-2026,Kabir Kulkarni,External SSD 1TB,Accessories,1,7804.12,Bengaluru,Debit Card,Pending
+ORD-10699,2025-13-45,Amit Kapoor,Mechanical Keyboard,Accessories,2,4125.45,Hyderabad,,Pending
+ORD-10952,2026-07-07,Kiara Bose,Smartphone,Mobile Devices,3,25168.58,Bengaluru,Cash,Pending
+ORD-11125,2026/01/25,Rohan Bose,Laptop,Computers,8,56473.77,,UPI,Delivered
+ORD-10442,2025-04-21,Swati Mohanty,Ergonomic Mouse,Accessories,,1985.65,Hyderabad,UPI,Delivered
+ORD-10664,2025-03-27,Ayaan Gupta,All-in-One Printer,Peripherals,5,12085.72,Bengaluru,cash,Delivered
+ORD-11142,2026-03-31,Aarav Bose,Ergonomic Mouse,Accessories,3,1902.97,Bengaluru,Debit Card,Delivered
+ORD-10318,2026-02-18,Sai Mohanty,Android Tablet,Mobile Devices,5,19210.88,Pune,Debit Card,Delivered
+ORD-10649,2025-01-30,Neha Kulkarni,Wireless Headphones,Audio,2,3365.45,Hyderabad,Net Banking,Delivered
+ORD-10710,2026-09-14,Atharv Nair,Laptop,Computers,3,999999.99,Chennai,DEBIT CARD,Delivered
+ORD-10973,2026-06-16,Aarav Reddy,Android Tablet,Mobile Devices,5,20045.57,Bengaluru,Credit Card,Delivered
+ORD-10628,2026-03-07,Pooja Iyer,USB-C Fast Charger,Accessories,1,1281.5,Kolkata,UPI,Shipped
+ORD-10633,2026/01/25,Swati Bhat,Android Tablet,Mobile Devices,1,20293.08,Bengaluru,Debit Card,Delivered
+ORD-10839,2025-08-21,,Ergonomic Mouse,Accessories,1,1987.5,Chennai,UPI,Delivered
+ORD-11164,2026-09-27,Priya Mohanty,HD Webcam,Peripherals,2,2396.89,Bengaluru,DEBIT CARD,Delivered
+ORD-10796,2026-10-24,Kabir Mohanty,USB-C Fast Charger,Accessories,2,1319.38,Bhubaneswar,UPI,Delivered
+ORD-10646,2025-10-07,Swati Kapoor,Mini Projector,Peripherals,1,14046.01,Bhubaneswar,Credit Card,Delivered
+ORD-11013,2026-06-15,Kabir Singh,Laptop,Computers,2,57081.76,Hyderabad,UPI,Delivered
+ORD-10557,2026-04-12,Riya Mishra,External SSD 1TB,Accessories,2,7782.38,Hyderabad,UPI,Delivered
+ORD-10682,2025-03-25,Siddharth Bose,External SSD 1TB,Accessories,2,7719.93,Hyderabad,COD,Delivered
+ORD-10578,2025-05-05,Vihaan Bose,Wi-Fi 6 Router,Accessories,2,4057.42,Kolkata,Credit Card,Delivered
+ORD-11110,2025-01-16,Navya Patel,HD Webcam,,3,2623.44,Chennai,UPI,Delivered
+ORD-10525,2026-03-17,Riya Verma,External SSD 1TB,Accessories,1,7823.23,Bhubaneswar,UPI,Delivered
+ORD-11060,2025-05-20,Amit Choudhury,Android Tablet,Mobile Devices,1,18540.27,Bhubaneswar,Net Banking,Delivered
+ORD-10541,2026-11-11,Karan Verma,Mechanical Keyboard,Accessories,3,4277.78,Delhi,UPI,Delivered
+ORD-10749,2025-06-06,Aadhya Verma,Wireless Headphones,Audio,1,3420.47,Kolkata,UPI,Delivered
+ORD-11156,2026-02-26,Navya Sen,USB-C Fast Charger,Accessories,3,1235.21,Hyderabad,Net Banking,Delivered
+ORD-10485,14/07/2025,Diya Kapoor,Wireless Headphones,Audio,3,3591.82,Bengaluru,Net Banking,Delivered
+ORD-10096,2026-02-15,Vivaan Verma,Smartphone,Mobile Devices,1,999999.99,Chennai,Credit Card,Delivered
+ORD-11021,2025-10-01,Deepak Rao,HD Webcam,Peripherals,3,2537.69,Kolkata,UPI,Delivered
+ORD-10564,14-Feb-2026,Vihaan Choudhury,Wi-Fi 6 Router,Accessories,1,4032.27,Mumbai,UPI,Delivered
+ORD-10743,2026-05-17,Swati Mishra,All-in-One Printer,Peripherals,5,11584.77,Bhubaneswar,UPI,Delivered
+ORD-10864,2025-09-16,Pari Sharma,Smartphone,Mobile Devices,1,26077.45,Bengaluru,UPI,Shipped
+ORD-10892,2026-08-26,Aadhya Nair,All-in-One Printer,Peripherals,3,12581.39,,UPI,Delivered
+ORD-11039,2025-08-19,Deepak Malhotra,Wireless Headphones,Audio,1,3568.15,,UPI,Cancelled
+ORD-10207,2025-08-19,Siddharth Patel,All-in-One Printer,Peripherals,8,11666.28,Hyderabad,UPI,Delivered
+ORD-10393,2026-03-10,Kiara Padhi,External SSD 1TB,Accessories,1,7585.69,Pune,UPI,Delivered
+ORD-10795,2026-05-03,Vikram Mishra,Wi-Fi 6 Router,Accessories,2,3782.7,Hyderabad,,Delivered
+ORD-10871,2026-08-14,Manish Mishra,Fitness Smartwatch,Mobile Devices,4,5203.92,Mumbai,UPI,Delivered
+ORD-10398,2025-05-14,Navya Bhat,Mechanical Keyboard,Accessories,2,4421.11,Mumbai,Net Banking,Returned
+ORD-10767,2025-09-07,Krishna Joshi,HD Webcam,Peripherals,1,2414.48,Pune,Debit Card,Delivered
+ORD-11146,2025-02-17,Arjun Kumar,Wireless Headphones,Audio,1,3634.59,Chennai,UPI,Pending
+ORD-11029,2026-10-08,Meera Patel,Laptop,Computers,2,52406.19,Mumbai,UPI,Delivered
+ORD-10643,2025-08-14,Saanvi Bose,Wi-Fi 6 Router,Accessories,2,3734.11,Bhubaneswar,Credit Card,Delivered
+ORD-10613,2025-05-22,Siddharth Kumar,Laptop,Computers,1,57241.45,Bhubaneswar,Debit Card,Delivered
+ORD-10961,2025-09-14,Meera Joshi,External SSD 1TB,Accessories,3,7394.74,Kolkata,UPI,delivered
+ORD-10726,2025-04-15,Amit Mohanty,HD Webcam,Peripherals,2,2407.51,Mumbai,Net Banking,Shipped
+ORD-10684,2025-01-20,Swati Reddy,Wireless Headphones,Audio,2,3387.69,Mumbai,UPI,Cancelled
+ORD-10099,2025-08-05,Reyansh Agarwal,Fitness Smartwatch,Mobile Devices,999,4848.35,Pune,UPI,Pending
+ORD-10805,2025-11-10,Anika Kumar,Bluetooth Speaker,Audio,2,2726.02,Bengaluru,Debit Card,Delivered
+ORD-10407,2025-04-25,Diya Malhotra,27-inch Monitor,Peripherals,5,16039.98,Chennai,UPI,Delivered
+ORD-10503,2026-06-04,Vihaan Padhi,Fitness Smartwatch,Mobile Devices,10,5025.76,Chennai,Credit Card,Shipped
+ORD-11072,2026-11-07,Saanvi Mohanty,Wi-Fi 6 Router,Accessories,1,3857.96,Delhi,UPI,Cancelled
+ORD-11057,2025-07-15,Aditya Das,Android Tablet,Mobile Devices,2,20177.46,Chennai,Debit Card,Returned
+ORD-10930,2026-03-12,Aarav Joshi,USB-C Fast Charger,Accessories,1,1257.42,Chennai,Credit Card,Delivered
+ORD-10780,2025-09-22,Anika Padhi,Fitness Smartwatch,Mobile Devices,1,4966.7,Pune,UPI,Delivered
+ORD-10201,2026-01-18,Shaurya Bhat,USB-C Fast Charger,Accessories,1,1346.99,Hyderabad,UPI,Pending
+ORD-10135,2026-09-03,Navya Reddy,Smartphone,Mobile Devices,2,23863.77,Chennai,Debit Card,Cancelled
+ORD-11052,2025-13-45,Deepak Kulkarni,All-in-One Printer,Peripherals,3,11837.95,Kolkata,Credit Card,Delivered
+ORD-10041,2025-04-10,Amit Bose,USB-C Fast Charger,Accessories,0,1324.14,Chennai,COD,Delivered
+ORD-11018,2026-03-29,Pari Singh,27-inch Monitor,Peripherals,8,15812.36,Delhi,Credit Card,Delivered
+ORD-10231,2025-05-16,Navya Rao,HD Webcam,,3,2464.85,Bhubaneswar,UPI,Delivered
+ORD-10379,2025-10-06,Ayaan Mohanty,Mechanical Keyboard,Accessories,1,4304.95,Delhi,UPI,Delivered
+ORD-10289,2025-10-20,Shruti Iyer,USB-C Fast Charger,Accessories,2,1361.29,Kolkata,Cash,pending
+ORD-10419,2025-11-12,Ayaan Sharma,Mini Projector,Peripherals,1,14421.22,Mumbai,net banking,Returned
+ORD-10392,2026-10-12,Pari Kapoor,All-in-One Printer,Peripherals,3,12517.82,Bhubaneswar,Cash,Delivered
+ORD-10593,2026-05-02,Kabir Bose,Android Tablet,Mobile Devices,5,19816.21,Chennai,UPI,Delivered
+ORD-11087,2026-08-09,Kiara Padhi,HD Webcam,Peripherals,1,2477.23,Bengaluru,Credit Card,Pending
+ORD-10648,2026-05-13,Shruti Malhotra,27-inch Monitor,Peripherals,1,16858.55,Kolkata,UPI,Delivered
+ORD-11153,2025-05-30,Siddharth Choudhury,Smartphone,Mobile Devices,4,24439.27,Kolkata,Net Banking,Pending
+ORD-10521,2025-01-01,Manish Sharma,Laptop,Computers,2,53246.5,Bengaluru,Credit Card,Delivered
+ORD-10065,2025-08-27,Amit Patel,External SSD 1TB,Accessories,3,7674.53,Pune,Debit Card,Delivered
+ORD-10015,2025-04-06,Krishna Patel,HD Webcam,Peripherals,2,2531.75,Kolkata,UPI,Delivered
+ORD-11065,2026-06-04,Riya Menon,Bluetooth Speaker,Audio,3,2779.53,Bengaluru,UPI,Delivered
+ORD-10493,2026-01-08,Pari Bose,Mechanical Keyboard,Accessories,2,4426.89,kolkata,UPI,Delivered
+ORD-10380,2025-10-16,Sneha Joshi,Mechanical Keyboard,Accessories,1,4246.21,Mumbai,Debit Card,delivered
+ORD-10188,2026-05-02,Manish Bose,Ergonomic Mouse,Accessories,2,1929.71,Chennai,Debit Card,Cancelled
+ORD-10764,2025-03-30,Vihaan Menon,HD Webcam,Peripherals,3,2560.93,Kolkata,Credit Card,Pending
+ORD-10217,2025-03-14,Saanvi Singh,External SSD 1TB,Accessories,2,7497.03,Chennai,Credit Card,Delivered
+ORD-10792,2026-05-16,Saanvi Mohanty,Smartphone,Mobile Devices,2,25799.54,Hyderabad,Credit Card,Delivered
+ORD-11077,2026-05-11,Navya Bose,Bluetooth Speaker,Audio,3,2732.66,Kolkata,Debit Card,Delivered
+ORD-10879,2025-09-12,Shruti Bhat,Android Tablet,Mobile Devices,3,19730.25,Bengaluru,Debit Card,Delivered
+ORD-10338,2026-02-10,Deepak Bhat,Bluetooth Speaker,Audio,2,2852.35,Mumbai,UPI,Pending
+ORD-10720,2026-02-11,Ananya Sharma,Android Tablet,Mobile Devices,8,19267.42,Delhi,Credit Card,Returned
+ORD-10296,2025-10-31,Myra Agarwal,Wireless Headphones,Audio,3,3370.72,Bengaluru,UPI,Delivered
+ORD-11017,2026-10-03,Atharv Mohanty,Mini Projector,Peripherals,2,14884.24,,Credit Card,Delivered
+ORD-10456,2026-02-13,Krishna Kulkarni,USB-C Fast Charger,Accessories,1,1356.12,Kolkata,Cash,Pending
+ORD-10816,2025-12-27,Atharv Menon,Laptop,Computers,10,52744.95,Bhubaneswar,UPI,Delivered
+ORD-10270,2025-02-21,Sai Padhi,All-in-One Printer,Peripherals,5,12546.38,Delhi,Credit Card,Pending
+ORD-10996,2026-07-18,Ayaan Sharma,Wi-Fi 6 Router,Accessories,2,3809.81,Mumbai,cod,Cancelled
+ORD-10202,03-25-2026,Amit Bose,Mechanical Keyboard,Accessories,1,4116.23,Chennai,DEBIT CARD,Delivered
+ORD-10162,2025-07-23,Kavita Patel,Bluetooth Speaker,Audio,1,2848.93,Pune,UPI,Delivered
+ORD-10730,2026-08-03,Pooja Bhat,Wi-Fi 6 Router,Accessories,5,3814.5,Delhi,UPI,Delivered
+ORD-10402,29-Mar-2026,Karan Sen,27-inch Monitor,Peripherals,3,15787.49,Bhubaneswar,Debit Card,Returned
+ORD-10703,2026-08-01,Kabir Choudhury,Laptop,Computers,4,0,Bhubaneswar,UPI,Delivered
+ORD-11130,2025-02-06,Sai Mohanty,27-inch Monitor,Peripherals,1,15730.29,Pune,UPI,Delivered
+ORD-10566,2025-06-01,Siddharth Malhotra,All-in-One Printer,Peripherals,10,11567.04,Bengaluru,UPI,Delivered
+ORD-11022,2026-07-17,Pari Bhat,27-inch Monitor,Peripherals,2,17136.03,Mumbai,Net Banking,Delivered
+ORD-11026,2026-05-12,Navya Gupta,HD Webcam,Peripherals,1,2530.61,Bhubaneswar,UPI,Cancelled
+ORD-11105,2025-04-13,Riya Gupta,Wi-Fi 6 Router,Accessories,1,3762.8,Bhubaneswar,UPI,Delivered
+ORD-10206,2025-09-11,Meera Joshi,27-inch Monitor,Peripherals,1,15758.08,Delhi,Debit Card,Pending
+ORD-10035,2025-06-09,Riya Reddy,USB-C Fast Charger,Accessories,1,1275.91,Bengaluru,CREDIT CARD,Returned
+ORD-10776,2025-07-06,Aditya Patel,Laptop,Computers,1,52278.15,Chennai,Credit Card,Returned
+ORD-10509,2026-07-22,Shaurya Agarwal,27-inch Monitor,Peripherals,2,17237.52,Kolkata,UPI,Delivered
+ORD-10894,2025-11-09,Ishaan Sen,All-in-One Printer,Peripherals,2,12441.49,Delhi,debit card,Delivered
+ORD-10092,2025-02-27,Karan Kumar,External SSD 1TB,Accessories,5,7226.91,Pune,UPI,Delivered
+ORD-10898,2026-09-17,Myra Gupta,USB-C Fast Charger,Accessories,1,999999.99,Hyderabad,Debit Card,Shipped
+ORD-10565,2025-09-07,Vikram Iyer,Wireless Headphones,Audio,1,3624.51,PUNE,Cash,Delivered
+ORD-10777,2026-05-15,Rohan Choudhury,Wi-Fi 6 Router,Accessories,10,3739.57,Bengaluru,Credit Card,Returned
+ORD-10242,2026-03-18,Swati Malhotra,Mechanical Keyboard,Accessories,4,4179.38,Bengaluru,COD,Delivered
+ORD-10014,2025-01-31,Meera Mohanty,HD Webcam,Peripherals,2,2495.9,Pune,Debit Card,Shipped
+ORD-10316,11-Mar-2025,Karan Mohanty,27-inch Monitor,Peripherals,5,16206.93,Bengaluru,net banking,Delivered
+ORD-10601,2026-10-04,Ishaan Padhi,Wireless Headphones,Audio,3,3656,HYDERABAD,Credit Card,Cancelled
+ORD-10388,2026-05-16,Sneha Bhat,27-inch Monitor,Peripherals,2,15930.43,Pune,Cash,Cancelled
+ORD-10167,2026-06-28,Rahul Kapoor,27-inch Monitor,Peripherals,0,16804.37,Bengaluru,UPI,Delivered
+ORD-10841,07-03-2025,Aadhya Joshi,Mechanical Keyboard,Accessories,5,4415.06,pune,CREDIT CARD,Delivered
+ORD-10021,2026-07-29,Aadhya Iyer,Wi-Fi 6 Router,Accessories,2,3769.79,Delhi,Net Banking,Delivered
+ORD-10647,2026-03-23,Rohan Iyer,HD Webcam,Peripherals,2,2464.57,Hyderabad,UPI,Delivered
+ORD-11155,2026-06-28,Shaurya Gupta,Wireless Headphones,Audio,1,3600.17,BHUBANESWAR,UPI,Delivered
+ORD-10832,2026-08-27,Aadhya Menon,Mini Projector,Peripherals,2,15148.17,Hyderabad,Credit Card,Delivered
+ORD-10563,2026-05-22,Ananya Sen,Bluetooth Speaker,Audio,8,2828.85,Bhubaneswar,UPI,Delivered
+ORD-10766,2026-04-07,,Smartphone,Mobile Devices,1,25497.26,Bhubaneswar,UPI,Delivered
+ORD-10687,2025-12-25,Swati Menon,Ergonomic Mouse,Accessories,2,1941.57,Mumbai,UPI,Pending
+ORD-10958,2026-03-19,Sneha Joshi,Mini Projector,Peripherals,1,14688.3,Mumbai,UPI,Delivered
+ORD-10190,2025-06-19,Nikhil Kapoor,Wi-Fi 6 Router,Accessories,1,,bengaluru,Debit Card,Delivered
+ORD-10976,2025-10-12,Siddharth Menon,Ergonomic Mouse,Accessories,2,1896.63,Chennai,COD,Pending
+ORD-10700,2025-05-10,Myra Sen,Mechanical Keyboard,Accessories,10,4288.63,Bhubaneswar,UPI,Cancelled
+ORD-10511,2025-07-16,Deepak Padhi,Wireless Headphones,Audio,2,3585.88,,CREDIT CARD,Returned
+ORD-11083,2026-04-12,Navya Menon,Android Tablet,Mobile Devices,3,19859.03,Chennai,Debit Card,Delivered
+ORD-10475,2026-09-03,Kavita Mishra,USB-C Fast Charger,Accessories,5,1314.37,Chennai,Debit Card,Pending
+ORD-10857,2025-10-19,Kabir Bose,Wireless Headphones,Audio,1,3327.45,bhubaneswar,Credit Card,Delivered
+ORD-10748,04-16-2026,Pooja Padhi,Ergonomic Mouse,Accessories,1,1873.49,Pune,UPI,Delivered
+ORD-10253,2025-12-14,Shruti Iyer,Ergonomic Mouse,Accessories,2,1941.07,Kolkata,net banking,Delivered
+ORD-10022,2025-07-23,Saanvi Agarwal,27-inch Monitor,Peripherals,1,16936.4,Chennai,Net Banking,Shipped
+ORD-10460,13-Oct-2025,Shaurya Iyer,Bluetooth Speaker,Audio,3,2751.9,Pune,UPI,Pending
+ORD-11185,2026-10-17,Swati Kulkarni,Smartphone,Mobile Devices,2,24962.26,Mumbai,Net Banking,Delivered
+ORD-10277,2026-02-21,Atharv Singh,Mechanical Keyboard,Accessories,3,4291.66,bhubaneswar,Credit Card,Delivered
+ORD-10956,2026-09-05,Saanvi Kapoor,All-in-One Printer,Peripherals,2,12375.55,Pune,Cash,Delivered
+ORD-10171,2026-05-16,,Android Tablet,Mobile Devices,2,20318.73,Pune,UPI,Delivered
+ORD-10386,2025-09-28,Sai Sen,Bluetooth Speaker,Audio,2,2751.57,Hyderabad,UPI,Delivered
+ORD-10806,2026-11-11,Priya Choudhury,Wireless Headphones,Audio,1,3324.15,MUMBAI,Net Banking,Returned
+ORD-10344,2025-03-16,Shruti Mohanty,Laptop,Computers,1,57023.16,Delhi,Credit Card,Delivered
+ORD-10770,2026-09-17,Sai Gupta,Fitness Smartwatch,Mobile Devices,3,4918.24,Bengaluru,COD,Delivered
+ORD-10131,2026-09-03,Navya Kapoor,Wi-Fi 6 Router,Accessories,5,3825.97,Pune,Net Banking,Cancelled
+ORD-10872,2026-10-07,Priya Sen,External SSD 1TB,Accessories,1,7498.25,Pune,UPI,Delivered
+ORD-11124,2026-07-01,Aarav Kulkarni,USB-C Fast Charger,Accessories,2,1249.89,Kolkata,UPI,DELIVERED
+ORD-10088,2026-10-18,Arjun Agarwal,Wireless Headphones,Audio,2,3555.57,Bhubaneswar,Debit Card,Delivered
+ORD-10331,2026-06-20,Sneha Reddy,Wi-Fi 6 Router,Accessories,3,3965.38,Pune,UPI,Delivered
+ORD-10322,2026/08/16,Krishna Verma,Wireless Headphones,Audio,1,3470.13,Mumbai,Debit Card,Pending
+ORD-10467,2025-01-29,Krishna Malhotra,Wi-Fi 6 Router,Accessories,3,3804.9,Kolkata,Cash,Delivered
+ORD-10122,2026-06-06,Vikram Patel,All-in-One Printer,Peripherals,1,11676.42,Pune,UPI,Delivered
+ORD-11045,2026-05-26,Rahul Bhat,Bluetooth Speaker,Audio,10,,Bengaluru,Debit Card,Delivered
+ORD-11096,2026-11-11,Pari Kumar,Mechanical Keyboard,,3,4092.39,Bhubaneswar,Credit Card,Shipped
+ORD-11131,2026-09-25,Shaurya Verma,Ergonomic Mouse,Accessories,1,1891.56,Chennai,COD,Pending
+ORD-10861,2025-12-15,Aadhya Menon,Mini Projector,Peripherals,1,14751.86,Pune,DEBIT CARD,Delivered
+ORD-11127,2026-10-04,Myra Iyer,USB-C Fast Charger,Accessories,3,1334.23,Bhubaneswar,Credit Card,Delivered
